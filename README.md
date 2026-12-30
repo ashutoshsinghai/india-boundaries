@@ -8,6 +8,8 @@
 
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Data: CC0 / CC-BY](https://img.shields.io/badge/data-CC0--1.0%20%2F%20CC--BY--4.0-green.svg)](LICENSE-DATA.md) [![Latest release](https://img.shields.io/github/v/release/ashutoshsinghai/india-boundaries?label=release)](../../releases/latest) [![States](https://img.shields.io/badge/states%20%2F%20UTs-36-orange.svg)](#download-a-state)
 
+**Last updated: 30 December 2026** &nbsp;·&nbsp; release [`v2026.12.30`](../../releases/latest) &nbsp;·&nbsp; source files from bharatlas dated 15 Nov – 6 Dec 2026
+
 **[⬇️ Download a state](#download-a-state)** &nbsp;·&nbsp; **[🧭 Layers](docs/LAYERS.md)** &nbsp;·&nbsp; **[📖 How to open the files](docs/USAGE.md)** &nbsp;·&nbsp; **[📦 All downloads](docs/DOWNLOADS.md)** &nbsp;·&nbsp; **[🙏 Credits](#credits)**
 
 </div>
@@ -27,28 +29,20 @@ This project cuts those files by state, so you download only your state, in the 
 
 ## What is inside a state
 
-| Layer | What it is | Boundaries as of | Shapefile | Parquet | GeoJSON |
-|---|---|:---:|:---:|:---:|:---:|
-| State outline | The state itself | 2024 | ✅ | ✅ | ✅ |
-| Districts | | 2026 | ✅ | ✅ | ✅ |
-| Sub-districts | Tehsils, taluks, mandals | 2023 | ✅ | ✅ | ✅ |
-| Blocks | Development blocks | 2024 | ✅ | ✅ | ✅ |
-| Gram panchayats | | 2024 | ✅ | ✅ | — |
-| Villages | | 2024 | ✅ | ✅ | — |
-| Towns and cities | Urban local bodies (ULBs) | not stated | ✅ | ✅ | ✅ |
-| Urban wards | | not stated | ✅ | ✅ | ✅ |
+| Layer | What it is | Boundaries as of | Last updated by bharatlas | Shapefile | Parquet | GeoJSON |
+|---|---|:---:|:---:|:---:|:---:|:---:|
+| State outline | The state itself | 2024 | 18 Nov 2026 | ✅ | ✅ | ✅ |
+| Districts | | 2026 | 6 Dec 2026 | ✅ | ✅ | ✅ |
+| Sub-districts | Tehsils, taluks, mandals | 2023 | 6 Dec 2026 | ✅ | ✅ | ✅ |
+| Blocks | Development blocks | 2024 | 6 Dec 2026 | ✅ | ✅ | ✅ |
+| Gram panchayats | | 2024 | 6 Dec 2026 | ✅ | ✅ | — |
+| Villages | | 2024 | 6 Dec 2026 | ✅ | ✅ | — |
+| Towns and cities | Urban local bodies (ULBs) | not stated | 15 Nov 2026 | ✅ | ✅ | ✅ |
+| Urban wards | | not stated | 15 Nov 2026 | ✅ | ✅ | ✅ |
 
-"Boundaries as of" is the year bharatlas gives each layer on its page. The layers are of different years, so they do not always line up with each other.
-
-**How fresh is this release?** It was cut on 30 December 2026 from bharatlas's files as they stood that day:
-
-| Layer | bharatlas last changed its file |
-|---|---|
-| States | 18 November 2026 |
-| Districts, sub-districts, blocks, gram panchayats, villages | 6 December 2026 |
-| Towns and cities, urban wards | 15 November 2026 |
-
-That is the date bharatlas re-published a file, not the date the boundaries were drawn; for that, go by "Boundaries as of".
+- **Boundaries as of** is the year bharatlas gives the layer on its page: the year the boundaries describe.
+- **Last updated by bharatlas** is the day bharatlas last re-published its file. This release was cut from those files on **30 December 2026**.
+- The layers are of different years, so they do not always line up with each other.
 
 **Why no GeoJSON for gram panchayats and villages?** bharatlas does not publish those two layers as GeoJSON, and this project does not convert formats. Use the Shapefile or Parquet for them.
 
