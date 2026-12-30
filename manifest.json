@@ -1,0 +1,2418 @@
+{
+ "made": "2026-12-30",
+ "source": "https://bharatlas.com",
+ "formats": [
+  "shp",
+  "geojson",
+  "parquet"
+ ],
+ "layers": {
+  "states": {
+   "file": "LGD_States",
+   "state_code_field": "State_LGD",
+   "licence": "CC0-1.0",
+   "page": "https://bharatlas.com/view/lgd_states",
+   "upstream": "Local Government Directory (LGD), boundaries from NIC Bharatmaps",
+   "formats": [
+    "shp",
+    "parquet",
+    "geojson"
+   ],
+   "source_files": {
+    "shp": "LGD_States.shp",
+    "parquet": "LGD_States.148c41d7.parquet",
+    "geojson": "LGD_States.geojson"
+   },
+   "rows_in_source": {
+    "shp": 36,
+    "parquet": 36,
+    "geojson": 36
+   },
+   "rows_without_a_state": {
+    "shp": 0,
+    "parquet": 0,
+    "geojson": 0
+   }
+  },
+  "districts": {
+   "file": "LGD_Districts",
+   "state_code_field": "state_lgd",
+   "licence": "CC-BY-4.0",
+   "page": "https://bharatlas.com/view/lgd_districts",
+   "upstream": "Local Government Directory (LGD), boundaries from NIC Bharatmaps",
+   "formats": [
+    "shp",
+    "parquet",
+    "geojson"
+   ],
+   "source_files": {
+    "shp": "LGD_Districts.shp",
+    "parquet": "LGD_Districts.cca2669d.parquet",
+    "geojson": "LGD_Districts.b80d1427.geojson"
+   },
+   "rows_in_source": {
+    "shp": 792,
+    "parquet": 792,
+    "geojson": 792
+   },
+   "rows_without_a_state": {
+    "shp": 0,
+    "parquet": 0,
+    "geojson": 0
+   }
+  },
+  "subdistricts": {
+   "file": "LGD_Subdistricts",
+   "state_code_field": "state_lgd",
+   "licence": "CC0-1.0",
+   "page": "https://bharatlas.com/view/lgd_subdistricts",
+   "upstream": "Local Government Directory (LGD), boundaries from NIC Bharatmaps",
+   "formats": [
+    "shp",
+    "parquet",
+    "geojson"
+   ],
+   "source_files": {
+    "shp": "LGD_Subdistricts.shp",
+    "parquet": "LGD_Subdistricts.1beccd3c.parquet",
+    "geojson": "LGD_Subdistricts.84cbe9f3.geojson"
+   },
+   "rows_in_source": {
+    "shp": 6471,
+    "parquet": 6471,
+    "geojson": 6471
+   },
+   "rows_without_a_state": {
+    "shp": 0,
+    "parquet": 0,
+    "geojson": 0
+   }
+  },
+  "blocks": {
+   "file": "LGD_Blocks",
+   "state_code_field": "state_lgd",
+   "licence": "CC0-1.0",
+   "page": "https://bharatlas.com/view/lgd_blocks",
+   "upstream": "Local Government Directory (LGD), boundaries from NIC Bharatmaps",
+   "formats": [
+    "shp",
+    "parquet",
+    "geojson"
+   ],
+   "source_files": {
+    "shp": "LGD_Blocks.shp",
+    "parquet": "LGD_Blocks.7689a0e3.parquet",
+    "geojson": "LGD_Blocks.46727fcf.geojson"
+   },
+   "rows_in_source": {
+    "shp": 7146,
+    "parquet": 7146,
+    "geojson": 7146
+   },
+   "rows_without_a_state": {
+    "shp": 0,
+    "parquet": 0,
+    "geojson": 0
+   }
+  },
+  "panchayats": {
+   "file": "LGD_panchayats",
+   "state_code_field": "st_lgd",
+   "licence": "CC0-1.0",
+   "page": "https://bharatlas.com/view/lgd_panchayats",
+   "upstream": "Local Government Directory (LGD), boundaries from NIC Bharatmaps",
+   "formats": [
+    "shp",
+    "parquet"
+   ],
+   "source_files": {
+    "shp": "LGD_panchayats.shp",
+    "parquet": "LGD_panchayats.4d19ab39.parquet"
+   },
+   "rows_in_source": {
+    "shp": 319287,
+    "parquet": 319287
+   },
+   "rows_without_a_state": {
+    "shp": 0,
+    "parquet": 0
+   }
+  },
+  "villages": {
+   "file": "LGD_Villages",
+   "state_code_field": "state_lgd",
+   "licence": "CC0-1.0",
+   "page": "https://bharatlas.com/view/lgd_villages",
+   "upstream": "Local Government Directory (LGD), boundaries from NIC Bharatmaps",
+   "formats": [
+    "shp",
+    "parquet"
+   ],
+   "source_files": {
+    "shp": "LGD_Villages.shp",
+    "parquet": "LGD_Villages.487fa00b.parquet"
+   },
+   "rows_in_source": {
+    "shp": 584615,
+    "parquet": 584615
+   },
+   "rows_without_a_state": {
+    "shp": 0,
+    "parquet": 0
+   }
+  },
+  "ulbs": {
+   "file": "SBM_ULBs",
+   "state_code_field": "stcode",
+   "licence": "CC0-1.0",
+   "page": "https://bharatlas.com/view/sbm_ulbs",
+   "upstream": "Swachh Bharat Mission (Urban), MoHUA",
+   "formats": [
+    "shp",
+    "parquet",
+    "geojson"
+   ],
+   "source_files": {
+    "shp": "SBM_ULBs.shp",
+    "parquet": "SBM_ULBs.parquet",
+    "geojson": "SBM_ULBs.geojson"
+   },
+   "rows_in_source": {
+    "shp": 3368,
+    "parquet": 3368,
+    "geojson": 3368
+   },
+   "rows_without_a_state": {
+    "shp": 8,
+    "parquet": 8,
+    "geojson": 8
+   }
+  },
+  "wards": {
+   "file": "SBM_Wards",
+   "state_code_field": "statecode",
+   "licence": "CC0-1.0",
+   "page": "https://bharatlas.com/view/sbm_wards",
+   "upstream": "Swachh Bharat Mission (Urban), MoHUA",
+   "formats": [
+    "shp",
+    "parquet",
+    "geojson"
+   ],
+   "source_files": {
+    "shp": "SBM_Wards.shp",
+    "parquet": "SBM_Wards.parquet",
+    "geojson": "SBM_Wards.geojson"
+   },
+   "rows_in_source": {
+    "shp": 70417,
+    "parquet": 70417,
+    "geojson": 70417
+   },
+   "rows_without_a_state": {
+    "shp": 2,
+    "parquet": 2,
+    "geojson": 2
+   }
+  }
+ },
+ "states": {
+  "01": {
+   "name": "JAMMU & KASHMIR",
+   "slug": "jammu-and-kashmir",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 22,
+     "parquet": 22,
+     "geojson": 22
+    },
+    "subdistricts": {
+     "shp": 78,
+     "parquet": 78,
+     "geojson": 78
+    },
+    "blocks": {
+     "shp": 257,
+     "parquet": 257,
+     "geojson": 257
+    },
+    "panchayats": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "villages": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "ulbs": {
+     "shp": 73,
+     "parquet": 73,
+     "geojson": 73
+    },
+    "wards": {
+     "shp": 869,
+     "parquet": 869,
+     "geojson": 869
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-01-jammu-and-kashmir-shp.zip",
+     "bytes": 3600479,
+     "sha256": "2797efb4be54d1c890f83ba4c643c437d300be6ae801f2159b04424ac2e64e53"
+    },
+    "geojson": {
+     "name": "boundaries-01-jammu-and-kashmir-geojson.zip",
+     "bytes": 2684088,
+     "sha256": "1757776a2c822cd15493e168199ef59395d097bb6476a1eedcc7f1dc3f60e68f"
+    },
+    "parquet": {
+     "name": "boundaries-01-jammu-and-kashmir-parquet.zip",
+     "bytes": 3102859,
+     "sha256": "442e5394fae09ceb3648e4bb431cb3b94b8eefed4c32e2a77d8542c16094f86a"
+    }
+   }
+  },
+  "02": {
+   "name": "HIMACHAL PRADESH",
+   "slug": "himachal-pradesh",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 12,
+     "parquet": 12,
+     "geojson": 12
+    },
+    "subdistricts": {
+     "shp": 123,
+     "parquet": 123,
+     "geojson": 123
+    },
+    "blocks": {
+     "shp": 81,
+     "parquet": 81,
+     "geojson": 81
+    },
+    "panchayats": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "villages": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "ulbs": {
+     "shp": 59,
+     "parquet": 59,
+     "geojson": 59
+    },
+    "wards": {
+     "shp": 531,
+     "parquet": 531,
+     "geojson": 531
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-02-himachal-pradesh-shp.zip",
+     "bytes": 7388140,
+     "sha256": "40c1115604ac34724c4d6da7083a5db3b044998632ae3536c3f6a1a906a82dea"
+    },
+    "geojson": {
+     "name": "boundaries-02-himachal-pradesh-geojson.zip",
+     "bytes": 5113639,
+     "sha256": "f1e3561a7cbc373e5e6624502fed00baea417ecfa9c732d5777bcee442c83702"
+    },
+    "parquet": {
+     "name": "boundaries-02-himachal-pradesh-parquet.zip",
+     "bytes": 6097693,
+     "sha256": "f8fb7516d707be1328931a7f91de43bcaca10073928e3a44aea1bb6dcdf5a5ba"
+    }
+   }
+  },
+  "03": {
+   "name": "PUNJAB",
+   "slug": "punjab",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 23,
+     "parquet": 23,
+     "geojson": 23
+    },
+    "subdistricts": {
+     "shp": 79,
+     "parquet": 79,
+     "geojson": 79
+    },
+    "blocks": {
+     "shp": 153,
+     "parquet": 153,
+     "geojson": 153
+    },
+    "panchayats": {
+     "shp": 12117,
+     "parquet": 12117
+    },
+    "villages": {
+     "shp": 12832,
+     "parquet": 12832
+    },
+    "ulbs": {
+     "shp": 167,
+     "parquet": 167,
+     "geojson": 167
+    },
+    "wards": {
+     "shp": 3160,
+     "parquet": 3160,
+     "geojson": 3160
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-03-punjab-shp.zip",
+     "bytes": 32859473,
+     "sha256": "d9088e46ca63a0b23aee169994e16db13922f9626b0fa527127817debe50f118"
+    },
+    "geojson": {
+     "name": "boundaries-03-punjab-geojson.zip",
+     "bytes": 5750909,
+     "sha256": "58d3f5a2f2bc1d5bfe69781e4d26a0284a2031851cfdab917d0a0f7fb67e5a24"
+    },
+    "parquet": {
+     "name": "boundaries-03-punjab-parquet.zip",
+     "bytes": 28243306,
+     "sha256": "057edde418e64036391292a2ba3ee77854b7c45a9ace299f60621c3b3b1e436d"
+    }
+   }
+  },
+  "04": {
+   "name": "CHANDIGARH",
+   "slug": "chandigarh",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "subdistricts": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "blocks": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "panchayats": {
+     "shp": 22,
+     "parquet": 22
+    },
+    "villages": {
+     "shp": 22,
+     "parquet": 22
+    },
+    "ulbs": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "wards": {
+     "shp": 35,
+     "parquet": 35,
+     "geojson": 35
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-04-chandigarh-shp.zip",
+     "bytes": 215464,
+     "sha256": "9a476f10bbae59a1f692166081552a961ad005525f3d6babee3ff0039d915c72"
+    },
+    "geojson": {
+     "name": "boundaries-04-chandigarh-geojson.zip",
+     "bytes": 109652,
+     "sha256": "3dcf32a9760caf32361377eab10c441d4bb2d1e35d98cf389604c3d33f78490d"
+    },
+    "parquet": {
+     "name": "boundaries-04-chandigarh-parquet.zip",
+     "bytes": 295383,
+     "sha256": "c51ab11279a475da077d82e5cb2369c76dc3d02ed28410c7e0d07487ae3bf3e1"
+    }
+   }
+  },
+  "05": {
+   "name": "UTTARAKHAND",
+   "slug": "uttarakhand",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 13,
+     "parquet": 13,
+     "geojson": 13
+    },
+    "subdistricts": {
+     "shp": 80,
+     "parquet": 80,
+     "geojson": 80
+    },
+    "blocks": {
+     "shp": 95,
+     "parquet": 95,
+     "geojson": 95
+    },
+    "panchayats": {
+     "shp": 13166,
+     "parquet": 13166
+    },
+    "villages": {
+     "shp": 17501,
+     "parquet": 17501
+    },
+    "ulbs": {
+     "shp": 92,
+     "parquet": 92,
+     "geojson": 92
+    },
+    "wards": {
+     "shp": 1000,
+     "parquet": 1000,
+     "geojson": 1000
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-05-uttarakhand-shp.zip",
+     "bytes": 30779550,
+     "sha256": "a5acfa172ffa9fe674181faa1334c5ad5100a8730c4db2624efb1d47880f602a"
+    },
+    "geojson": {
+     "name": "boundaries-05-uttarakhand-geojson.zip",
+     "bytes": 3957471,
+     "sha256": "1baf3f387ff0379f16af26603bd17a233136cbd5132a2b34672e8ead2d3fcbbb"
+    },
+    "parquet": {
+     "name": "boundaries-05-uttarakhand-parquet.zip",
+     "bytes": 25510172,
+     "sha256": "b9f5bc5cd19ece1def7f498c6bc4dff90196bafa6c9c7b6183eab5f66ed8fb1b"
+    }
+   }
+  },
+  "06": {
+   "name": "HARYANA",
+   "slug": "haryana",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 23,
+     "parquet": 23,
+     "geojson": 23
+    },
+    "subdistricts": {
+     "shp": 82,
+     "parquet": 82,
+     "geojson": 82
+    },
+    "blocks": {
+     "shp": 142,
+     "parquet": 142,
+     "geojson": 142
+    },
+    "panchayats": {
+     "shp": 6331,
+     "parquet": 6331
+    },
+    "villages": {
+     "shp": 6838,
+     "parquet": 6838
+    },
+    "ulbs": {
+     "shp": 84,
+     "parquet": 84,
+     "geojson": 84
+    },
+    "wards": {
+     "shp": 1506,
+     "parquet": 1506,
+     "geojson": 1506
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-06-haryana-shp.zip",
+     "bytes": 23827168,
+     "sha256": "5b609e914d328cc02c64cabbfe1bc2b824c0f50e0a05e6be7ea92251c935c7a2"
+    },
+    "geojson": {
+     "name": "boundaries-06-haryana-geojson.zip",
+     "bytes": 4994457,
+     "sha256": "da1b33f1e178dc2133e17d292df9b52aa8e04322539d96097252039ad6f0ce9d"
+    },
+    "parquet": {
+     "name": "boundaries-06-haryana-parquet.zip",
+     "bytes": 20280570,
+     "sha256": "dcb4e1c4fd50f61b2d18ca65c3110122085bd2129080d3472249ee4ca7671763"
+    }
+   }
+  },
+  "07": {
+   "name": "DELHI",
+   "slug": "delhi",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 13,
+     "parquet": 13,
+     "geojson": 13
+    },
+    "subdistricts": {
+     "shp": 34,
+     "parquet": 34,
+     "geojson": 34
+    },
+    "blocks": {
+     "shp": 12,
+     "parquet": 12,
+     "geojson": 12
+    },
+    "panchayats": {
+     "shp": 382,
+     "parquet": 382
+    },
+    "villages": {
+     "shp": 382,
+     "parquet": 382
+    },
+    "ulbs": {
+     "shp": 5,
+     "parquet": 5,
+     "geojson": 5
+    },
+    "wards": {
+     "shp": 256,
+     "parquet": 256,
+     "geojson": 256
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-07-delhi-shp.zip",
+     "bytes": 7098188,
+     "sha256": "c24aec4a489bff0350e5b499b890eeba388a4b057b2bf687e07bb248d6348699"
+    },
+    "geojson": {
+     "name": "boundaries-07-delhi-geojson.zip",
+     "bytes": 1941249,
+     "sha256": "5ce0428a2fdec19922098eebb0b7ab2fbb91ac60db48f7f33d73da0f62b81b21"
+    },
+    "parquet": {
+     "name": "boundaries-07-delhi-parquet.zip",
+     "bytes": 5779321,
+     "sha256": "9c2d7b58034f269c008a61a46a4d802c1eb056438ec5cbbb363b1600e90a2227"
+    }
+   }
+  },
+  "08": {
+   "name": "RAJASTHAN",
+   "slug": "rajasthan",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 41,
+     "parquet": 41,
+     "geojson": 41
+    },
+    "subdistricts": {
+     "shp": 315,
+     "parquet": 315,
+     "geojson": 315
+    },
+    "blocks": {
+     "shp": 348,
+     "parquet": 348,
+     "geojson": 348
+    },
+    "panchayats": {
+     "shp": 17244,
+     "parquet": 17244
+    },
+    "villages": {
+     "shp": 40102,
+     "parquet": 40102
+    },
+    "ulbs": {
+     "shp": 210,
+     "parquet": 210,
+     "geojson": 210
+    },
+    "wards": {
+     "shp": 7424,
+     "parquet": 7424,
+     "geojson": 7424
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-08-rajasthan-shp.zip",
+     "bytes": 90170066,
+     "sha256": "de065846fdb59a08dfa0275c2dc17df743c05d5d91cea99d22c5c6ba2f44c4b7"
+    },
+    "geojson": {
+     "name": "boundaries-08-rajasthan-geojson.zip",
+     "bytes": 16118103,
+     "sha256": "cdd95d63c027512f394681b22113bc40a0b22fdfa84a381d7c7b7fa67d303296"
+    },
+    "parquet": {
+     "name": "boundaries-08-rajasthan-parquet.zip",
+     "bytes": 74561030,
+     "sha256": "506c3d92858275166e299c9126e96d1c4b7abe1ed3cee156e7be2d7c0cf44671"
+    }
+   }
+  },
+  "09": {
+   "name": "UTTAR PRADESH",
+   "slug": "uttar-pradesh",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 75,
+     "parquet": 75,
+     "geojson": 75
+    },
+    "subdistricts": {
+     "shp": 316,
+     "parquet": 316,
+     "geojson": 316
+    },
+    "blocks": {
+     "shp": 822,
+     "parquet": 822,
+     "geojson": 822
+    },
+    "panchayats": {
+     "shp": 72045,
+     "parquet": 72045
+    },
+    "villages": {
+     "shp": 101729,
+     "parquet": 101729
+    },
+    "ulbs": {
+     "shp": 519,
+     "parquet": 519,
+     "geojson": 519
+    },
+    "wards": {
+     "shp": 11843,
+     "parquet": 11843,
+     "geojson": 11843
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-09-uttar-pradesh-shp.zip",
+     "bytes": 170531046,
+     "sha256": "bfd40d06205ec3466f858ece1b379b0c6a58c134c8910c92ef0a2e014a529b98"
+    },
+    "geojson": {
+     "name": "boundaries-09-uttar-pradesh-geojson.zip",
+     "bytes": 27067467,
+     "sha256": "4718db4eb667c91ac10c459c636810c41ff5656ff4778f21cca1dcaa9ddcd698"
+    },
+    "parquet": {
+     "name": "boundaries-09-uttar-pradesh-parquet.zip",
+     "bytes": 144814792,
+     "sha256": "8450a36b87553f81a0d4748fc59abd4d0d728110e658aaf8c4cf1f40505dd2dc"
+    }
+   }
+  },
+  "10": {
+   "name": "BIHAR",
+   "slug": "bihar",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 38,
+     "parquet": 38,
+     "geojson": 38
+    },
+    "subdistricts": {
+     "shp": 533,
+     "parquet": 533,
+     "geojson": 533
+    },
+    "blocks": {
+     "shp": 534,
+     "parquet": 534,
+     "geojson": 534
+    },
+    "panchayats": {
+     "shp": 13392,
+     "parquet": 13392
+    },
+    "villages": {
+     "shp": 43332,
+     "parquet": 43332
+    },
+    "ulbs": {
+     "shp": 58,
+     "parquet": 58,
+     "geojson": 58
+    },
+    "wards": {
+     "shp": 2502,
+     "parquet": 2502,
+     "geojson": 2502
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-10-bihar-shp.zip",
+     "bytes": 55022844,
+     "sha256": "cb4b73b642296f650e5f79f182a3b6dca6251cfddc9691a1b22bc21e3a51fabe"
+    },
+    "geojson": {
+     "name": "boundaries-10-bihar-geojson.zip",
+     "bytes": 12374177,
+     "sha256": "a4941257f87c70113882226a7d22e592c10d787473c287a37765ee8fe0620473"
+    },
+    "parquet": {
+     "name": "boundaries-10-bihar-parquet.zip",
+     "bytes": 46729894,
+     "sha256": "c6f456fa9cfc3cf390a61dec3d44ebd108f301c2a8010fc39deaf86ec6ba0e51"
+    }
+   }
+  },
+  "11": {
+   "name": "SIKKIM",
+   "slug": "sikkim",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 6,
+     "parquet": 6,
+     "geojson": 6
+    },
+    "subdistricts": {
+     "shp": 9,
+     "parquet": 9,
+     "geojson": 9
+    },
+    "blocks": {
+     "shp": 26,
+     "parquet": 26,
+     "geojson": 26
+    },
+    "panchayats": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "villages": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "ulbs": {
+     "shp": 6,
+     "parquet": 6,
+     "geojson": 6
+    },
+    "wards": {
+     "shp": 46,
+     "parquet": 46,
+     "geojson": 46
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-11-sikkim-shp.zip",
+     "bytes": 1286358,
+     "sha256": "42e8d4d0370cf14003f5c5e503732043203b2e3443cf798abb689d09b56c0da4"
+    },
+    "geojson": {
+     "name": "boundaries-11-sikkim-geojson.zip",
+     "bytes": 888719,
+     "sha256": "c2722e954c1fcd7417a1d4bcacccfb9d241b6ae579a62749b3b56ad4d9fcf18d"
+    },
+    "parquet": {
+     "name": "boundaries-11-sikkim-parquet.zip",
+     "bytes": 1267547,
+     "sha256": "9d13ad3765eb59e0867412e5f9cb4ae4e5a6c49cc917c188bdbbeca9c1123c98"
+    }
+   }
+  },
+  "12": {
+   "name": "ARUNACHAL PRADESH",
+   "slug": "arunachal-pradesh",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 27,
+     "parquet": 27,
+     "geojson": 27
+    },
+    "subdistricts": {
+     "shp": 185,
+     "parquet": 185,
+     "geojson": 185
+    },
+    "blocks": {
+     "shp": 125,
+     "parquet": 125,
+     "geojson": 125
+    },
+    "panchayats": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "villages": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "ulbs": {
+     "shp": 2,
+     "parquet": 2,
+     "geojson": 2
+    },
+    "wards": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-12-arunachal-pradesh-shp.zip",
+     "bytes": 1758614,
+     "sha256": "922ae0e0fff723e85ecb99f664581c85e980b97ba62600e861fd9abc728e8796"
+    },
+    "geojson": {
+     "name": "boundaries-12-arunachal-pradesh-geojson.zip",
+     "bytes": 1286175,
+     "sha256": "324535f1392022c140bd1bcb33d83a5dc0d2e224cf897fcf4c56b50c15d8a7e2"
+    },
+    "parquet": {
+     "name": "boundaries-12-arunachal-pradesh-parquet.zip",
+     "bytes": 1817506,
+     "sha256": "cae2ece6f82e86654c58d8cbba69541b9a6956f21eb49c97d6c7f2218bbea651"
+    }
+   }
+  },
+  "13": {
+   "name": "NAGALAND",
+   "slug": "nagaland",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 17,
+     "parquet": 17,
+     "geojson": 17
+    },
+    "subdistricts": {
+     "shp": 112,
+     "parquet": 112,
+     "geojson": 112
+    },
+    "blocks": {
+     "shp": 74,
+     "parquet": 74,
+     "geojson": 74
+    },
+    "panchayats": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "villages": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "ulbs": {
+     "shp": 8,
+     "parquet": 8,
+     "geojson": 8
+    },
+    "wards": {
+     "shp": 67,
+     "parquet": 67,
+     "geojson": 67
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-13-nagaland-shp.zip",
+     "bytes": 6244952,
+     "sha256": "6b38c37ec90d7839b676ba7cdf5a866f679475167f9b8a89d1d28250065e2107"
+    },
+    "geojson": {
+     "name": "boundaries-13-nagaland-geojson.zip",
+     "bytes": 4189842,
+     "sha256": "9e3279d0542b5c31044d970ef3298c3f0f8a06448a3dd83a7514d70be120503b"
+    },
+    "parquet": {
+     "name": "boundaries-13-nagaland-parquet.zip",
+     "bytes": 4432247,
+     "sha256": "0d8397898ca86b0316c5c84d25417eeab07c5b9a29e1c5b1eb841a518c8a91cc"
+    }
+   }
+  },
+  "14": {
+   "name": "MANIPUR",
+   "slug": "manipur",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 16,
+     "parquet": 16,
+     "geojson": 16
+    },
+    "subdistricts": {
+     "shp": 39,
+     "parquet": 39,
+     "geojson": 39
+    },
+    "blocks": {
+     "shp": 39,
+     "parquet": 39,
+     "geojson": 39
+    },
+    "panchayats": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "villages": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "ulbs": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    },
+    "wards": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-14-manipur-shp.zip",
+     "bytes": 3490327,
+     "sha256": "3501abb5493233f3f65b9a06cecad4faccfa8340609cc9025afd9ce51b3914a2"
+    },
+    "geojson": {
+     "name": "boundaries-14-manipur-geojson.zip",
+     "bytes": 2269250,
+     "sha256": "a33fedbe5cd627fd429f42a702aa2974409c86cc3aa35af96d6db73fc12e9090"
+    },
+    "parquet": {
+     "name": "boundaries-14-manipur-parquet.zip",
+     "bytes": 2766831,
+     "sha256": "26772a045fef2e1fe49af12f36850aebe3d354767a41d79e1dee71c250325bb4"
+    }
+   }
+  },
+  "15": {
+   "name": "MIZORAM",
+   "slug": "mizoram",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 11,
+     "parquet": 11,
+     "geojson": 11
+    },
+    "subdistricts": {
+     "shp": 26,
+     "parquet": 26,
+     "geojson": 26
+    },
+    "blocks": {
+     "shp": 26,
+     "parquet": 26,
+     "geojson": 26
+    },
+    "panchayats": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "villages": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "ulbs": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    },
+    "wards": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-15-mizoram-shp.zip",
+     "bytes": 3506060,
+     "sha256": "14899d53980169a62985bbd0140cadf893a1a7d2abcab2c42f4c46f3eea39aff"
+    },
+    "geojson": {
+     "name": "boundaries-15-mizoram-geojson.zip",
+     "bytes": 2349415,
+     "sha256": "2a4807ab26d8a3bd0ef4bfa16d81b7e09a0eb4f947820ff34fff55e66f803085"
+    },
+    "parquet": {
+     "name": "boundaries-15-mizoram-parquet.zip",
+     "bytes": 2929989,
+     "sha256": "847732cd6b4aaf03379cc7c2825f7e3473f594a1298c378c1e661f8ebe5af3a1"
+    }
+   }
+  },
+  "16": {
+   "name": "TRIPURA",
+   "slug": "tripura",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 8,
+     "parquet": 8,
+     "geojson": 8
+    },
+    "subdistricts": {
+     "shp": 23,
+     "parquet": 23,
+     "geojson": 23
+    },
+    "blocks": {
+     "shp": 58,
+     "parquet": 58,
+     "geojson": 58
+    },
+    "panchayats": {
+     "shp": 703,
+     "parquet": 703
+    },
+    "villages": {
+     "shp": 880,
+     "parquet": 880
+    },
+    "ulbs": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    },
+    "wards": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-16-tripura-shp.zip",
+     "bytes": 7665412,
+     "sha256": "497d11c24c179935107ccd9555dc9bde46a41cb698c3731f2a604ac1035ccea7"
+    },
+    "geojson": {
+     "name": "boundaries-16-tripura-geojson.zip",
+     "bytes": 1984252,
+     "sha256": "f5f72b86bbb3b1edcf1fc0f1d82faefa511002d0442cd20749a8cf4d9c6b77f5"
+    },
+    "parquet": {
+     "name": "boundaries-16-tripura-parquet.zip",
+     "bytes": 6667578,
+     "sha256": "d1197072036fab23ad02492df452f321022c5104f617fa12f79c41f6e5dc89da"
+    }
+   }
+  },
+  "17": {
+   "name": "MEGHALAYA",
+   "slug": "meghalaya",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 12,
+     "parquet": 12,
+     "geojson": 12
+    },
+    "subdistricts": {
+     "shp": 39,
+     "parquet": 39,
+     "geojson": 39
+    },
+    "blocks": {
+     "shp": 39,
+     "parquet": 39,
+     "geojson": 39
+    },
+    "panchayats": {
+     "shp": 1,
+     "parquet": 1
+    },
+    "villages": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "ulbs": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    },
+    "wards": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-17-meghalaya-shp.zip",
+     "bytes": 2071654,
+     "sha256": "0a737caebf035f1ebca27b9045191447a543381d800151e24f7784ed4284f1d8"
+    },
+    "geojson": {
+     "name": "boundaries-17-meghalaya-geojson.zip",
+     "bytes": 1419742,
+     "sha256": "9d02f083791276553e22190a5b366962643d2e8aea508bf3b5f70c3c5cef24fd"
+    },
+    "parquet": {
+     "name": "boundaries-17-meghalaya-parquet.zip",
+     "bytes": 2096729,
+     "sha256": "3311f2974bfc6588f6688dd5417daab694c82014c39b6382d2882328629c5069"
+    }
+   }
+  },
+  "18": {
+   "name": "ASSAM",
+   "slug": "assam",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 35,
+     "parquet": 35,
+     "geojson": 35
+    },
+    "subdistricts": {
+     "shp": 172,
+     "parquet": 172,
+     "geojson": 172
+    },
+    "blocks": {
+     "shp": 232,
+     "parquet": 232,
+     "geojson": 232
+    },
+    "panchayats": {
+     "shp": 7865,
+     "parquet": 7865
+    },
+    "villages": {
+     "shp": 20998,
+     "parquet": 20998
+    },
+    "ulbs": {
+     "shp": 70,
+     "parquet": 70,
+     "geojson": 70
+    },
+    "wards": {
+     "shp": 499,
+     "parquet": 499,
+     "geojson": 499
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-18-assam-shp.zip",
+     "bytes": 30214483,
+     "sha256": "98f9d059fb8bcd31aa43be84fbbd5d3ac58151b679e57c3b71a0e954f9548aea"
+    },
+    "geojson": {
+     "name": "boundaries-18-assam-geojson.zip",
+     "bytes": 6870559,
+     "sha256": "09ef79dfbb56845838510c26b2ef251d0178615508d1e875a67cb45a70061c82"
+    },
+    "parquet": {
+     "name": "boundaries-18-assam-parquet.zip",
+     "bytes": 25767446,
+     "sha256": "c82bb8b5deb0401fe044a1178027a40828f4de641fc6620d06ecdaf96410d15b"
+    }
+   }
+  },
+  "19": {
+   "name": "WEST BENGAL",
+   "slug": "west-bengal",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 23,
+     "parquet": 23,
+     "geojson": 23
+    },
+    "subdistricts": {
+     "shp": 368,
+     "parquet": 368,
+     "geojson": 368
+    },
+    "blocks": {
+     "shp": 344,
+     "parquet": 344,
+     "geojson": 344
+    },
+    "panchayats": {
+     "shp": 6323,
+     "parquet": 6323
+    },
+    "villages": {
+     "shp": 40890,
+     "parquet": 40890
+    },
+    "ulbs": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    },
+    "wards": {
+     "shp": 183,
+     "parquet": 183,
+     "geojson": 183
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-19-west-bengal-shp.zip",
+     "bytes": 62403992,
+     "sha256": "6c91792713713130745c06c8b4607162f2ec460529bcc2e7400eaf4dc76a5b65"
+    },
+    "geojson": {
+     "name": "boundaries-19-west-bengal-geojson.zip",
+     "bytes": 10697207,
+     "sha256": "4beb5a856f1ec0d6c93f16ba5fac95ba17e5deeb4deb590a6fbcadcedfc063ec"
+    },
+    "parquet": {
+     "name": "boundaries-19-west-bengal-parquet.zip",
+     "bytes": 52217937,
+     "sha256": "bbcf57a3adfb994cb786f0ea56df6b54597e29f7e414a6b83696b69b75a59332"
+    }
+   }
+  },
+  "20": {
+   "name": "JHARKHAND",
+   "slug": "jharkhand",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 24,
+     "parquet": 24,
+     "geojson": 24
+    },
+    "subdistricts": {
+     "shp": 270,
+     "parquet": 270,
+     "geojson": 270
+    },
+    "blocks": {
+     "shp": 263,
+     "parquet": 263,
+     "geojson": 263
+    },
+    "panchayats": {
+     "shp": 7354,
+     "parquet": 7354
+    },
+    "villages": {
+     "shp": 32931,
+     "parquet": 32931
+    },
+    "ulbs": {
+     "shp": 39,
+     "parquet": 39,
+     "geojson": 39
+    },
+    "wards": {
+     "shp": 868,
+     "parquet": 868,
+     "geojson": 868
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-20-jharkhand-shp.zip",
+     "bytes": 37818780,
+     "sha256": "d5854e75bcce7e99ae621aa8c7ceab39e09dc1249649a389fb5b478d4c9b9798"
+    },
+    "geojson": {
+     "name": "boundaries-20-jharkhand-geojson.zip",
+     "bytes": 6634967,
+     "sha256": "d33e8f84a0d642bc2c52913fe1969939cccb63514da25b5bea7f4cdf60da6af4"
+    },
+    "parquet": {
+     "name": "boundaries-20-jharkhand-parquet.zip",
+     "bytes": 32019957,
+     "sha256": "9b89416adf4c449c4da845a3465cdce4699ef31a7de04622fa21216c53c90466"
+    }
+   }
+  },
+  "21": {
+   "name": "ODISHA",
+   "slug": "odisha",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 30,
+     "parquet": 30,
+     "geojson": 30
+    },
+    "subdistricts": {
+     "shp": 476,
+     "parquet": 476,
+     "geojson": 476
+    },
+    "blocks": {
+     "shp": 314,
+     "parquet": 314,
+     "geojson": 314
+    },
+    "panchayats": {
+     "shp": 16092,
+     "parquet": 16092
+    },
+    "villages": {
+     "shp": 52663,
+     "parquet": 52663
+    },
+    "ulbs": {
+     "shp": 108,
+     "parquet": 108,
+     "geojson": 108
+    },
+    "wards": {
+     "shp": 1752,
+     "parquet": 1752,
+     "geojson": 1752
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-21-odisha-shp.zip",
+     "bytes": 78466332,
+     "sha256": "a8f805d731a9fa759f7d029b74d7928404f357792f60989fa7a01ba3ee0ae278"
+    },
+    "geojson": {
+     "name": "boundaries-21-odisha-geojson.zip",
+     "bytes": 12468854,
+     "sha256": "aa212e554b0a1fe2b606b8489a732628a333766f0060fb5ec78da67f5f03ae83"
+    },
+    "parquet": {
+     "name": "boundaries-21-odisha-parquet.zip",
+     "bytes": 64665948,
+     "sha256": "d779899520f0bddaad42f82fabe425c1c269c5e67438fca1f340e466a3aba870"
+    }
+   }
+  },
+  "22": {
+   "name": "CHHATTISGARH",
+   "slug": "chhattisgarh",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 33,
+     "parquet": 33,
+     "geojson": 33
+    },
+    "subdistricts": {
+     "shp": 164,
+     "parquet": 164,
+     "geojson": 164
+    },
+    "blocks": {
+     "shp": 146,
+     "parquet": 146,
+     "geojson": 146
+    },
+    "panchayats": {
+     "shp": 15751,
+     "parquet": 15751
+    },
+    "villages": {
+     "shp": 20761,
+     "parquet": 20761
+    },
+    "ulbs": {
+     "shp": 169,
+     "parquet": 169,
+     "geojson": 169
+    },
+    "wards": {
+     "shp": 3253,
+     "parquet": 3253,
+     "geojson": 3253
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-22-chhattisgarh-shp.zip",
+     "bytes": 61968225,
+     "sha256": "e8c676fff22685efbb4c2130ea20d01bfd11528d5494a4c31a1c8733f227ed20"
+    },
+    "geojson": {
+     "name": "boundaries-22-chhattisgarh-geojson.zip",
+     "bytes": 9332076,
+     "sha256": "21da9ade17acd462f93041f2472bb79423eb8ce329772b144e227159d6a58c1a"
+    },
+    "parquet": {
+     "name": "boundaries-22-chhattisgarh-parquet.zip",
+     "bytes": 50491065,
+     "sha256": "c62262e0cee7c60ba1987c0770f635db0790f5f88abe9adf6e13fcd46304bfe6"
+    }
+   }
+  },
+  "23": {
+   "name": "MADHYA PRADESH",
+   "slug": "madhya-pradesh",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 55,
+     "parquet": 55,
+     "geojson": 55
+    },
+    "subdistricts": {
+     "shp": 416,
+     "parquet": 416,
+     "geojson": 416
+    },
+    "blocks": {
+     "shp": 313,
+     "parquet": 313,
+     "geojson": 313
+    },
+    "panchayats": {
+     "shp": 32188,
+     "parquet": 32188
+    },
+    "villages": {
+     "shp": 47571,
+     "parquet": 47571
+    },
+    "ulbs": {
+     "shp": 347,
+     "parquet": 347,
+     "geojson": 347
+    },
+    "wards": {
+     "shp": 6290,
+     "parquet": 6290,
+     "geojson": 6290
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-23-madhya-pradesh-shp.zip",
+     "bytes": 172002711,
+     "sha256": "8014bcf9df55203c9616050e505e240bbcad33c1ac01a036b05a9114947072e3"
+    },
+    "geojson": {
+     "name": "boundaries-23-madhya-pradesh-geojson.zip",
+     "bytes": 30455124,
+     "sha256": "f9606b02c4336d1cb3530d303796828283e759de4b874d5df4a9dfe7c00e2cc7"
+    },
+    "parquet": {
+     "name": "boundaries-23-madhya-pradesh-parquet.zip",
+     "bytes": 135584334,
+     "sha256": "1fb6f944af618ee156ceebb0c4968cae60b7168d617e49f4d809e2bbd7425803"
+    }
+   }
+  },
+  "24": {
+   "name": "GUJARAT",
+   "slug": "gujarat",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 34,
+     "parquet": 34,
+     "geojson": 34
+    },
+    "subdistricts": {
+     "shp": 252,
+     "parquet": 252,
+     "geojson": 252
+    },
+    "blocks": {
+     "shp": 251,
+     "parquet": 251,
+     "geojson": 251
+    },
+    "panchayats": {
+     "shp": 15133,
+     "parquet": 15133
+    },
+    "villages": {
+     "shp": 18763,
+     "parquet": 18763
+    },
+    "ulbs": {
+     "shp": 166,
+     "parquet": 166,
+     "geojson": 166
+    },
+    "wards": {
+     "shp": 1619,
+     "parquet": 1619,
+     "geojson": 1619
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-24-gujarat-shp.zip",
+     "bytes": 85211467,
+     "sha256": "712f804e74dfe2ee312d6d816799ddd9b71dc171444f154b1301f772e3fe0283"
+    },
+    "geojson": {
+     "name": "boundaries-24-gujarat-geojson.zip",
+     "bytes": 13893212,
+     "sha256": "8cea564b9888e8279118a08d3e397376aefb5e1af8696d0fed0077780f03b264"
+    },
+    "parquet": {
+     "name": "boundaries-24-gujarat-parquet.zip",
+     "bytes": 67936614,
+     "sha256": "50e86ede84f7b14fa7479cfd3a7bbe5b071345beb85be9302f7468f3873180c4"
+    }
+   }
+  },
+  "27": {
+   "name": "MAHARASHTRA",
+   "slug": "maharashtra",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 36,
+     "parquet": 36,
+     "geojson": 36
+    },
+    "subdistricts": {
+     "shp": 361,
+     "parquet": 361,
+     "geojson": 361
+    },
+    "blocks": {
+     "shp": 357,
+     "parquet": 357,
+     "geojson": 357
+    },
+    "panchayats": {
+     "shp": 35707,
+     "parquet": 35707
+    },
+    "villages": {
+     "shp": 48610,
+     "parquet": 48610
+    },
+    "ulbs": {
+     "shp": 410,
+     "parquet": 410,
+     "geojson": 410
+    },
+    "wards": {
+     "shp": 6671,
+     "parquet": 6671,
+     "geojson": 6671
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-27-maharashtra-shp.zip",
+     "bytes": 271568598,
+     "sha256": "b92d3df2ce87fe49f4a8f1c47895f4f4ea8454271aed6b4e4796286ca6d11852"
+    },
+    "geojson": {
+     "name": "boundaries-27-maharashtra-geojson.zip",
+     "bytes": 29682290,
+     "sha256": "e69cade0b44723c378cef5de10886d5a92a28720ef8610f453c6b60b0e02af8d"
+    },
+    "parquet": {
+     "name": "boundaries-27-maharashtra-parquet.zip",
+     "bytes": 207472359,
+     "sha256": "d6631aca0c61d310f7ad9722f4f3b3dfc9c84c377b4a86f5ba0c491927da1c80"
+    }
+   }
+  },
+  "28": {
+   "name": "ANDHRA PRADESH",
+   "slug": "andhra-pradesh",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 28,
+     "parquet": 28,
+     "geojson": 28
+    },
+    "subdistricts": {
+     "shp": 671,
+     "parquet": 671,
+     "geojson": 671
+    },
+    "blocks": {
+     "shp": 670,
+     "parquet": 670,
+     "geojson": 670
+    },
+    "panchayats": {
+     "shp": 12275,
+     "parquet": 12275
+    },
+    "villages": {
+     "shp": 15443,
+     "parquet": 15443
+    },
+    "ulbs": {
+     "shp": 110,
+     "parquet": 110,
+     "geojson": 110
+    },
+    "wards": {
+     "shp": 3378,
+     "parquet": 3378,
+     "geojson": 3378
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-28-andhra-pradesh-shp.zip",
+     "bytes": 55447374,
+     "sha256": "ced144ba21839ea09ccedd598dbc552c9f80a4b3c75474c0ec5c090e7a5983a2"
+    },
+    "geojson": {
+     "name": "boundaries-28-andhra-pradesh-geojson.zip",
+     "bytes": 15053190,
+     "sha256": "ee371e54cdfd84ad07091a7c57f4af984dff857e4c9813c7c6b1579b317475e7"
+    },
+    "parquet": {
+     "name": "boundaries-28-andhra-pradesh-parquet.zip",
+     "bytes": 45799530,
+     "sha256": "fd61e7328d2da17e30cd3f2d7ee13fa8d9c423d975fbc6479eb21e4358d5ec65"
+    }
+   }
+  },
+  "29": {
+   "name": "KARNATAKA",
+   "slug": "karnataka",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 31,
+     "parquet": 31,
+     "geojson": 31
+    },
+    "subdistricts": {
+     "shp": 234,
+     "parquet": 234,
+     "geojson": 234
+    },
+    "blocks": {
+     "shp": 234,
+     "parquet": 234,
+     "geojson": 234
+    },
+    "panchayats": {
+     "shp": 9349,
+     "parquet": 9349
+    },
+    "villages": {
+     "shp": 30416,
+     "parquet": 30416
+    },
+    "ulbs": {
+     "shp": 277,
+     "parquet": 277,
+     "geojson": 277
+    },
+    "wards": {
+     "shp": 6736,
+     "parquet": 6736,
+     "geojson": 6736
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-29-karnataka-shp.zip",
+     "bytes": 54268232,
+     "sha256": "9938aed6b01f0e04d8d98fee77875bcf213bb4dc8aa92b63ada34517d60fd753"
+    },
+    "geojson": {
+     "name": "boundaries-29-karnataka-geojson.zip",
+     "bytes": 13906380,
+     "sha256": "d67d0b39ed871cf01a20db8f61ee58f57a9a80b4b6ee0ca2c6d7de381e7ff812"
+    },
+    "parquet": {
+     "name": "boundaries-29-karnataka-parquet.zip",
+     "bytes": 45664279,
+     "sha256": "27df2fc306e4057d3e0293e7fce2ef5d33a4194b8bdb3a03427257c9f980ec23"
+    }
+   }
+  },
+  "30": {
+   "name": "GOA",
+   "slug": "goa",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 3,
+     "parquet": 3,
+     "geojson": 3
+    },
+    "subdistricts": {
+     "shp": 12,
+     "parquet": 12,
+     "geojson": 12
+    },
+    "blocks": {
+     "shp": 12,
+     "parquet": 12,
+     "geojson": 12
+    },
+    "panchayats": {
+     "shp": 230,
+     "parquet": 230
+    },
+    "villages": {
+     "shp": 385,
+     "parquet": 385
+    },
+    "ulbs": {
+     "shp": 12,
+     "parquet": 12,
+     "geojson": 12
+    },
+    "wards": {
+     "shp": 117,
+     "parquet": 117,
+     "geojson": 117
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-30-goa-shp.zip",
+     "bytes": 2541212,
+     "sha256": "15c9ddc5678b378a5850412f869a21a36a5daef385dfe31cbb586c18b2fa259c"
+    },
+    "geojson": {
+     "name": "boundaries-30-goa-geojson.zip",
+     "bytes": 724142,
+     "sha256": "5b907d8623e46799f158ead39e6a8f47456629e95b619cb80502bf51ba92df72"
+    },
+    "parquet": {
+     "name": "boundaries-30-goa-parquet.zip",
+     "bytes": 2361063,
+     "sha256": "f393edbb2438d63ef97be5dcbcfc77e88d8592e6e13e7b724c7959282133e989"
+    }
+   }
+  },
+  "31": {
+   "name": "LAKSHADWEEP",
+   "slug": "lakshadweep",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "subdistricts": {
+     "shp": 10,
+     "parquet": 10,
+     "geojson": 10
+    },
+    "blocks": {
+     "shp": 10,
+     "parquet": 10,
+     "geojson": 10
+    },
+    "panchayats": {
+     "shp": 27,
+     "parquet": 27
+    },
+    "villages": {
+     "shp": 27,
+     "parquet": 27
+    },
+    "ulbs": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    },
+    "wards": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-31-lakshadweep-shp.zip",
+     "bytes": 138276,
+     "sha256": "4975888f7ec8b3bb6ee76928174bff0cac0087c77db149e0eae92edd2a3d2693"
+    },
+    "geojson": {
+     "name": "boundaries-31-lakshadweep-geojson.zip",
+     "bytes": 58814,
+     "sha256": "c23e83322e38c5a2eaa0d345190a5a2a32e55bd36a6ef854fbdd8dba00f5feb4"
+    },
+    "parquet": {
+     "name": "boundaries-31-lakshadweep-parquet.zip",
+     "bytes": 235478,
+     "sha256": "8eab46dc5ffd06d4c5873dc009eaac74d3673953cacd227817a31044e888600b"
+    }
+   }
+  },
+  "32": {
+   "name": "KERALA",
+   "slug": "kerala",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 14,
+     "parquet": 14,
+     "geojson": 14
+    },
+    "subdistricts": {
+     "shp": 76,
+     "parquet": 76,
+     "geojson": 76
+    },
+    "blocks": {
+     "shp": 152,
+     "parquet": 152,
+     "geojson": 152
+    },
+    "panchayats": {
+     "shp": 1144,
+     "parquet": 1144
+    },
+    "villages": {
+     "shp": 1623,
+     "parquet": 1623
+    },
+    "ulbs": {
+     "shp": 77,
+     "parquet": 77,
+     "geojson": 77
+    },
+    "wards": {
+     "shp": 2568,
+     "parquet": 2568,
+     "geojson": 2568
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-32-kerala-shp.zip",
+     "bytes": 18570519,
+     "sha256": "be2888590de7ab5ac638450f06c7e6017b5d55c780a501c5bbd173acb29f56f9"
+    },
+    "geojson": {
+     "name": "boundaries-32-kerala-geojson.zip",
+     "bytes": 6815600,
+     "sha256": "19ee37ce30ddc277e4e8f491b7be9b71ec69e6193ccedbbd92209ea715b822bb"
+    },
+    "parquet": {
+     "name": "boundaries-32-kerala-parquet.zip",
+     "bytes": 14642725,
+     "sha256": "c5d969d4bfe1c1a7640f64f5d2736064ec9628caede212ee333b7f914ec5c021"
+    }
+   }
+  },
+  "33": {
+   "name": "TAMIL NADU",
+   "slug": "tamil-nadu",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 38,
+     "parquet": 38,
+     "geojson": 38
+    },
+    "subdistricts": {
+     "shp": 300,
+     "parquet": 300,
+     "geojson": 300
+    },
+    "blocks": {
+     "shp": 387,
+     "parquet": 387,
+     "geojson": 387
+    },
+    "panchayats": {
+     "shp": 14456,
+     "parquet": 14456
+    },
+    "villages": {
+     "shp": 18159,
+     "parquet": 18159
+    },
+    "ulbs": {
+     "shp": 152,
+     "parquet": 152,
+     "geojson": 152
+    },
+    "wards": {
+     "shp": 3752,
+     "parquet": 3752,
+     "geojson": 3752
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-33-tamil-nadu-shp.zip",
+     "bytes": 59643186,
+     "sha256": "a465d17599d9ba72d421042905b966ceb56ab94d956c52f4bc6eee6aab3ccc52"
+    },
+    "geojson": {
+     "name": "boundaries-33-tamil-nadu-geojson.zip",
+     "bytes": 12631835,
+     "sha256": "511d1196cc533e8e415dfa7f1739304e1ea0d2a3ac20e38af39875f426bf3200"
+    },
+    "parquet": {
+     "name": "boundaries-33-tamil-nadu-parquet.zip",
+     "bytes": 49293556,
+     "sha256": "e38464d6b47ce5d26ff2129229fa6e18134265beb4de58186e4ed339ad35d5a8"
+    }
+   }
+  },
+  "34": {
+   "name": "PUDUCHERRY",
+   "slug": "puducherry",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 2,
+     "parquet": 2,
+     "geojson": 2
+    },
+    "subdistricts": {
+     "shp": 8,
+     "parquet": 8,
+     "geojson": 8
+    },
+    "blocks": {
+     "shp": 7,
+     "parquet": 7,
+     "geojson": 7
+    },
+    "panchayats": {
+     "shp": 112,
+     "parquet": 112
+    },
+    "villages": {
+     "shp": 130,
+     "parquet": 130
+    },
+    "ulbs": {
+     "shp": 2,
+     "parquet": 2,
+     "geojson": 2
+    },
+    "wards": {
+     "shp": 76,
+     "parquet": 76,
+     "geojson": 76
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-34-puducherry-shp.zip",
+     "bytes": 638597,
+     "sha256": "4fb0cbef5dad97dae327a0fdfc4f7584761ebb61296aa3b7fe81bbeec70cc30b"
+    },
+    "geojson": {
+     "name": "boundaries-34-puducherry-geojson.zip",
+     "bytes": 238943,
+     "sha256": "85cfbb148c90f19db206f44947debf9ab1779b02652911eebf9916dc04e0c164"
+    },
+    "parquet": {
+     "name": "boundaries-34-puducherry-parquet.zip",
+     "bytes": 748389,
+     "sha256": "0548952799e823763e90b27794a64c8e0a64424dff7f448f7da092a181e367a8"
+    }
+   }
+  },
+  "35": {
+   "name": "ANDAMAN & NICOBAR",
+   "slug": "andaman-and-nicobar",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 3,
+     "parquet": 3,
+     "geojson": 3
+    },
+    "subdistricts": {
+     "shp": 9,
+     "parquet": 9,
+     "geojson": 9
+    },
+    "blocks": {
+     "shp": 9,
+     "parquet": 9,
+     "geojson": 9
+    },
+    "panchayats": {
+     "shp": 751,
+     "parquet": 751
+    },
+    "villages": {
+     "shp": 799,
+     "parquet": 799
+    },
+    "ulbs": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    },
+    "wards": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-35-andaman-and-nicobar-shp.zip",
+     "bytes": 12363139,
+     "sha256": "9f6868e4cd0beec802f36612ddfbbce0170779f90eb7c6169ed0a03be70756ae"
+    },
+    "geojson": {
+     "name": "boundaries-35-andaman-and-nicobar-geojson.zip",
+     "bytes": 4310531,
+     "sha256": "785d3eec7b47bfa29fadb55fb81a2859a310a7ec2e0ffd14cc9441e4d5a4ae04"
+    },
+    "parquet": {
+     "name": "boundaries-35-andaman-and-nicobar-parquet.zip",
+     "bytes": 10849409,
+     "sha256": "66474d791231ec66a9e207333a5141928abe9f2eff73d11851b0851744be56d0"
+    }
+   }
+  },
+  "36": {
+   "name": "TELANGANA",
+   "slug": "telangana",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 33,
+     "parquet": 33,
+     "geojson": 33
+    },
+    "subdistricts": {
+     "shp": 587,
+     "parquet": 587,
+     "geojson": 587
+    },
+    "blocks": {
+     "shp": 588,
+     "parquet": 588,
+     "geojson": 588
+    },
+    "panchayats": {
+     "shp": 9086,
+     "parquet": 9086
+    },
+    "villages": {
+     "shp": 10738,
+     "parquet": 10738
+    },
+    "ulbs": {
+     "shp": 136,
+     "parquet": 136,
+     "geojson": 136
+    },
+    "wards": {
+     "shp": 3411,
+     "parquet": 3411,
+     "geojson": 3411
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-36-telangana-shp.zip",
+     "bytes": 34004983,
+     "sha256": "78a07fb4728195316fa03fc78271be75122dc83905fdee2c4c13864a10b4cb74"
+    },
+    "geojson": {
+     "name": "boundaries-36-telangana-geojson.zip",
+     "bytes": 8854550,
+     "sha256": "83bb0642bbb6ccfc1f0df4000bdf8a08d0fdba9e3afa89ef8d8755fcd410f10e"
+    },
+    "parquet": {
+     "name": "boundaries-36-telangana-parquet.zip",
+     "bytes": 28801311,
+     "sha256": "ec68b18fbab818f66c66a56df8f81eb8e2869468bc7784c33922ffd2243b89d1"
+    }
+   }
+  },
+  "37": {
+   "name": "LADAKH",
+   "slug": "ladakh",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 8,
+     "parquet": 8,
+     "geojson": 8
+    },
+    "subdistricts": {
+     "shp": 8,
+     "parquet": 8,
+     "geojson": 8
+    },
+    "blocks": {
+     "shp": 22,
+     "parquet": 22,
+     "geojson": 22
+    },
+    "panchayats": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "villages": {
+     "shp": 0,
+     "parquet": 0
+    },
+    "ulbs": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    },
+    "wards": {
+     "shp": 0,
+     "parquet": 0,
+     "geojson": 0
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-37-ladakh-shp.zip",
+     "bytes": 716208,
+     "sha256": "3c6ebe0b396f526923b5b22f719158eae14cc5ecbb93dc3d60beb0eb47b0b951"
+    },
+    "geojson": {
+     "name": "boundaries-37-ladakh-geojson.zip",
+     "bytes": 514222,
+     "sha256": "bbe71c9bc5bd6fb08f9d41fc5e5b9a0814f15c8581cdb1dcac7576584537496f"
+    },
+    "parquet": {
+     "name": "boundaries-37-ladakh-parquet.zip",
+     "bytes": 764082,
+     "sha256": "d79a24be0ef5afa2c47c21b1401da929e54e76d0bbdcddb2ce24aa092ef79581"
+    }
+   }
+  },
+  "38": {
+   "name": "DADRA,NAGAR HAVELI,DAMAN & DIU",
+   "slug": "dadra-nagar-haveli-daman-and-diu",
+   "rows": {
+    "states": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "districts": {
+     "shp": 3,
+     "parquet": 3,
+     "geojson": 3
+    },
+    "subdistricts": {
+     "shp": 3,
+     "parquet": 3,
+     "geojson": 3
+    },
+    "blocks": {
+     "shp": 3,
+     "parquet": 3,
+     "geojson": 3
+    },
+    "panchayats": {
+     "shp": 41,
+     "parquet": 41
+    },
+    "villages": {
+     "shp": 90,
+     "parquet": 90
+    },
+    "ulbs": {
+     "shp": 1,
+     "parquet": 1,
+     "geojson": 1
+    },
+    "wards": {
+     "shp": 2,
+     "parquet": 2,
+     "geojson": 2
+    }
+   },
+   "files": {
+    "shp": {
+     "name": "boundaries-38-dadra-nagar-haveli-daman-and-diu-shp.zip",
+     "bytes": 397835,
+     "sha256": "12ffaebddb8d093327b72be081e7684db5b15e491294136571c3f0edcacead0f"
+    },
+    "geojson": {
+     "name": "boundaries-38-dadra-nagar-haveli-daman-and-diu-geojson.zip",
+     "bytes": 126876,
+     "sha256": "074d2c5cd78bef1b7423bd8dbe7d5b35d90186f4dfd1bfbc5c35d0f07edb637e"
+    },
+    "parquet": {
+     "name": "boundaries-38-dadra-nagar-haveli-daman-and-diu-parquet.zip",
+     "bytes": 505989,
+     "sha256": "71bf06212ec5eeda7d0bd9b1b4e7c9157433ce6ba8c47ef4e1bdb2c650e49327"
+    }
+   }
+  }
+ },
+ "row_counts_that_differ_between_formats": []
+}
