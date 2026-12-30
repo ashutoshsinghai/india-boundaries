@@ -77,7 +77,7 @@ def downloads_page(man):
     total = {f: sum(m["files"][f]["bytes"] for m in man["states"].values()) for f in man["formats"]}
     out = ["# Downloads", "", f"Files made {man['made']}. Every link points at the latest release.", "",
            f"All states together: Shapefile {total['shp'] / 1e9:.2f} GB, GeoJSON {total['geojson'] / 1e9:.2f} GB, Parquet {total['parquet'] / 1e9:.2f} GB. "
-           "If you want the whole country, download bharatlas's all-India files instead (see the README).", "",
+           "If you want the whole country, download bharatlas's all-India files instead: [direct links for every layer and format](../README.md#need-all-of-india-at-once).", "",
            "## File names", "", "```", "boundaries-<LGD state code>-<state>-<format>.zip", "```", "",
            "The LGD state code is in the name so that a script can pick a state without guessing how its name is spelled.", "", "## By script", "", "```bash",
            "# one state, one format", f"curl -LO {DL}boundaries-21-odisha-parquet.zip", "", "# every state in one format (GitHub CLI)",

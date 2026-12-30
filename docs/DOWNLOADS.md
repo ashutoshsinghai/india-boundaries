@@ -2,7 +2,7 @@
 
 Files made 2026-12-30. Every link points at the latest release.
 
-All states together: Shapefile 1.49 GB, GeoJSON 1.07 GB, Parquet 1.21 GB. If you want the whole country, download bharatlas's all-India files instead (see the README).
+All states together: Shapefile 1.49 GB, GeoJSON 1.07 GB, Parquet 1.21 GB. If you want the whole country, download bharatlas's all-India files instead: [direct links for every layer and format](../README.md#need-all-of-india-at-once).
 
 ## File names
 

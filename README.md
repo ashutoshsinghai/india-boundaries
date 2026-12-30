@@ -158,20 +158,18 @@ Found by comparing each row's position with the outline of the state its code na
 
 ## Need all of India at once?
 
-Then you do not need this project. Download the all-India files straight from bharatlas:
-
-| Layer | bharatlas page |
-|---|---|
-| States | <https://bharatlas.com/view/lgd_states> |
-| Districts | <https://bharatlas.com/view/lgd_districts> |
-| Sub-districts | <https://bharatlas.com/view/lgd_subdistricts> |
-| Blocks | <https://bharatlas.com/view/lgd_blocks> |
-| Gram panchayats | <https://bharatlas.com/view/lgd_panchayats> |
-| Villages | <https://bharatlas.com/view/lgd_villages> |
-| Towns and cities (ULBs) | <https://bharatlas.com/view/sbm_ulbs> |
-| Urban wards | <https://bharatlas.com/view/sbm_wards> |
-
-Each page offers Parquet, Shapefile, PMTiles, and for most layers GeoJSON and KML (not GeoJSON for villages and gram panchayats). bharatlas also has many layers this project does not carry.
+Then you do not need this project. Download the all-India files straight from bharatlas. Each link below is the file itself, on bharatlas's server:
+| Layer | Shapefile | GeoJSON | Parquet | bharatlas page |
+|---|---|---|---|---|
+| States | [11 MB](https://data.bharatlas.com/admin/states/LGD_States.shp.zip) | [26 MB](https://data.bharatlas.com/admin/states/LGD_States.geojson) | [8 MB](https://data.bharatlas.com/admin/states/LGD_States.148c41d7.parquet) | [lgd_states](https://bharatlas.com/view/lgd_states) |
+| Districts | [52 MB](https://data.bharatlas.com/admin/districts/LGD_Districts.7c20380e.shp.zip) | [122 MB](https://data.bharatlas.com/admin/districts/LGD_Districts.b80d1427.geojson) | [54 MB](https://data.bharatlas.com/admin/districts/LGD_Districts.cca2669d.parquet) | [lgd_districts](https://bharatlas.com/view/lgd_districts) |
+| Sub-districts | [106 MB](https://data.bharatlas.com/admin/subdistricts/LGD_Subdistricts.c52a8cca.shp.zip) | [271 MB](https://data.bharatlas.com/admin/subdistricts/LGD_Subdistricts.84cbe9f3.geojson) | [67 MB](https://data.bharatlas.com/admin/subdistricts/LGD_Subdistricts.1beccd3c.parquet) | [lgd_subdistricts](https://bharatlas.com/view/lgd_subdistricts) |
+| Blocks | [111 MB](https://data.bharatlas.com/admin/blocks/LGD_Blocks.e564e96e.shp.zip) | [286 MB](https://data.bharatlas.com/admin/blocks/LGD_Blocks.46727fcf.geojson) | [71 MB](https://data.bharatlas.com/admin/blocks/LGD_Blocks.7689a0e3.parquet) | [lgd_blocks](https://bharatlas.com/view/lgd_blocks) |
+| Gram panchayats | [457 MB](https://data.bharatlas.com/admin/panchayats/LGD_panchayats.2dc7d80c.shp.zip) | not published | [330 MB](https://data.bharatlas.com/admin/panchayats/LGD_panchayats.4d19ab39.parquet) | [lgd_panchayats](https://bharatlas.com/view/lgd_panchayats) |
+| Villages | [577 MB](https://data.bharatlas.com/admin/villages/LGD_Villages.5e40364d.shp.zip) | not published | [421 MB](https://data.bharatlas.com/admin/villages/LGD_Villages.487fa00b.parquet) | [lgd_villages](https://bharatlas.com/view/lgd_villages) |
+| Towns and cities (ULBs) | [18 MB](https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.shp.zip) | [44 MB](https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson) | [14 MB](https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.parquet) | [sbm_ulbs](https://bharatlas.com/view/sbm_ulbs) |
+| Urban wards | [81 MB](https://data.bharatlas.com/boundaries/sbm-wards/SBM_Wards.shp.zip) | [268 MB](https://data.bharatlas.com/boundaries/sbm-wards/SBM_Wards.geojson) | [64 MB](https://data.bharatlas.com/boundaries/sbm-wards/SBM_Wards.parquet) | [sbm_wards](https://bharatlas.com/view/sbm_wards) |
+Links checked on 30 December 2026. bharatlas puts a version code in most file names, so a link stops working when it publishes a newer file; the page in the last column always has the current one. Each page also offers PMTiles, and KML for some layers. bharatlas has many layers this project does not carry.
 
 ## Quick start
 
@@ -239,7 +237,7 @@ Three further checks were run once by hand for this release:
 ```bash
 pip install geopandas pyogrio pyarrow shapely
 
-# 1. download bharatlas's all-India files (links on the layer pages above):
+# 1. download bharatlas's all-India files (direct links under "Need all of India at once?"):
 #    the eight shapefile ZIPs, unpacked into <layer>_unzipped/, and the .parquet and .geojson files into originals/
 # 2. cut them by state
 python scripts/split_by_state.py --shp-dir bharatlas --originals-dir bharatlas/originals --out-dir dist
