@@ -23,7 +23,7 @@ This project cuts those files by state, so you download only your state, in the 
 - **One state, one download.** Eight layers in a single ZIP, from 0.1 MB to a few hundred MB.
 - **Three formats.** Shapefile for QGIS and ArcGIS, GeoJSON for web maps, Parquet for DuckDB, pandas and R.
 - **Nothing altered.** Each format is cut from bharatlas's own file of that format. No shape is edited, no column renamed, nothing converted.
-- **Checked.** Every file is compared with the original it was cut from. See [How the files are checked](#how-the-files-are-checked).
+- **Checked.** Every file is compared with the original it was cut from: 2,763 checks, 0 failures in this release. See [How the files are checked](#how-the-files-are-checked).
 
 ## What is inside a state
 
@@ -39,7 +39,16 @@ This project cuts those files by state, so you download only your state, in the 
 | Urban wards | | not stated | ✅ | ✅ | ✅ |
 
 "Boundaries as of" is the year bharatlas gives each layer on its page. The layers are of different years, so they do not always line up with each other.
-bharatlas last changed these files between 15 November and 6 December 2026; this release was cut from them on 30 December 2026.
+
+**How fresh is this release?** It was cut on 30 December 2026 from bharatlas's files as they stood that day:
+
+| Layer | bharatlas last changed its file |
+|---|---|
+| States | 18 November 2026 |
+| Districts, sub-districts, blocks, gram panchayats, villages | 6 December 2026 |
+| Towns and cities, urban wards | 15 November 2026 |
+
+That is the date bharatlas re-published a file, not the date the boundaries were drawn; for that, go by "Boundaries as of".
 
 **Why no GeoJSON for gram panchayats and villages?** bharatlas does not publish those two layers as GeoJSON, and this project does not convert formats. Use the Shapefile or Parquet for them.
 
@@ -192,16 +201,33 @@ More, including R and how to tell which district a point is in: **[docs/USAGE.md
 
 ## How the files are checked
 
-`scripts/verify.py` compares every per-state file with the bharatlas original it was cut from:
+Every per-state file is compared with the bharatlas original it was cut from. For this release (`v2026.12.30`):
+
+| | |
+|---|---:|
+| Files checked | **108** ZIPs, 36 states × 3 formats |
+| Checks run | **2,763** |
+| Failures | **0** |
+| Shapes compared point for point | about 992,000 |
+
+What each check is:
 
 | Format | What is checked |
 |---|---|
-| Shapefile | Same columns and column types, same values, same shapes, same coordinate system |
+| Shapefile | Same columns and column types, same values, shapes identical point for point, same coordinate system |
 | Parquet | Same schema; the rows equal the original's rows of that state, value for value |
 | GeoJSON | Valid JSON; every feature line is a line of the original, unchanged |
-| All | Rows of all states + rows with no state code = rows of the original; a state has the same row count in every format |
+| All | Rows of all states + rows with no state code = rows of the original; a state has the same row count in every format; each ZIP matches its SHA-256 |
 
-The result of the run behind a release is attached to it as `verify-report.json`.
+Run it yourself with `scripts/verify.py`. The report of the run behind a release is attached to it as [`verify-report.json`](../../releases/latest/download/verify-report.json).
+
+Three further checks were run once by hand for this release:
+
+- **Recount with a different tool.** Rows per state, layer and format, counted with DuckDB straight from bharatlas's files: 0 mismatches against `manifest.json`.
+- **Same features in every format.** Row ids and state codes are the same, in the same order, in the Shapefile, Parquet and GeoJSON of every layer.
+- **Position against the state outline.** Districts, sub-districts and blocks: every row's centre lies inside the state its code names. Towns: 2 of 3,360 lie outside. Urban wards: 11 of 70,415 lie outside, 7 of them far. These are the rows listed under [Rows filed under another state in the source](#rows-filed-under-another-state-in-the-source).
+
+**Not checked:** villages and gram panchayats were not put through the position test against the state outline (only a coarser bounding-box test, which found nothing). The files were opened with Python and DuckDB; they were not test-opened in QGIS, ArcGIS, or on Windows.
 
 ## Make the files yourself
 
