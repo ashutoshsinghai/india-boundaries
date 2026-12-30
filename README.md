@@ -262,6 +262,14 @@ ATTRIBUTION.md       who made the data and how to credit them
 
 The data itself is in [Releases](../../releases/latest), not in the repository.
 
+## Related datasets
+
+Part of a family of open India datasets. The polygons here are what the others use for spatial joins and admin lookups.
+
+- **[india-lgd](https://github.com/ashutoshsinghai/india-lgd)** — the Local Government Directory as a single SQLite file: every district, taluk, block, village, GP & ward (3.6M rows). The LGD codes attached to these polygons resolve there.
+- **[india-pincodes](https://github.com/ashutoshsinghai/india-pincodes)** — India Post pincode directory (165,627 offices) enriched by point-in-polygon joins against **these** boundary files.
+- **[india-schools](https://github.com/ashutoshsinghai/india-schools)** — every school in India, consolidated from UDISE+ (1.74M records).
+
 ## Licence
 
 - **Code and documentation:** [MIT](LICENSE).
