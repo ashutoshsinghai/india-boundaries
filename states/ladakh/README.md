@@ -18,8 +18,8 @@ LGD state code **37** · files made 2026-12-30 from [bharatlas](https://bharatla
 | [Districts](https://bharatlas.com/view/lgd_districts) | 8 | `LGD_Districts.shp` | `LGD_Districts.parquet` | `LGD_Districts.geojson` | CC-BY-4.0 |
 | [Sub-districts](https://bharatlas.com/view/lgd_subdistricts) | 8 | `LGD_Subdistricts.shp` | `LGD_Subdistricts.parquet` | `LGD_Subdistricts.geojson` | CC0-1.0 |
 | [Blocks](https://bharatlas.com/view/lgd_blocks) | 22 | `LGD_Blocks.shp` | `LGD_Blocks.parquet` | `LGD_Blocks.geojson` | CC0-1.0 |
-| [Gram panchayats](https://bharatlas.com/view/lgd_panchayats) | 0 | no rows | no rows | not published by bharatlas | CC0-1.0 |
-| [Villages](https://bharatlas.com/view/lgd_villages) | 0 | no rows | no rows | not published by bharatlas | CC0-1.0 |
+| [Gram panchayats](https://bharatlas.com/view/lgd_panchayats) | 0 | no rows | no rows | no rows | CC0-1.0 |
+| [Villages](https://bharatlas.com/view/lgd_villages) | 0 | no rows | no rows | no rows | CC0-1.0 |
 | [Towns and cities (ULBs)](https://bharatlas.com/view/sbm_ulbs) | 0 | no rows | no rows | no rows | CC0-1.0 |
 | [Urban wards](https://bharatlas.com/view/sbm_wards) | 0 | no rows | no rows | no rows | CC0-1.0 |
 
@@ -28,9 +28,9 @@ LGD state code **37** · files made 2026-12-30 from [bharatlas](https://bharatla
 ## Check a download
 
 ```
-3c6ebe0b396f526923b5b22f719158eae14cc5ecbb93dc3d60beb0eb47b0b951  boundaries-37-ladakh-shp.zip
-bbe71c9bc5bd6fb08f9d41fc5e5b9a0814f15c8581cdb1dcac7576584537496f  boundaries-37-ladakh-geojson.zip
-d79a24be0ef5afa2c47c21b1401da929e54e76d0bbdcddb2ce24aa092ef79581  boundaries-37-ladakh-parquet.zip
+1d6fcdde4de59ba3ce3e3305a2f979d6576116e6c5a10507d8680a32929627f9  boundaries-37-ladakh-shp.zip
+8b0183ad667e5ffea196a184f4477b60089da8226cdc3fb18baffeafb878d8cb  boundaries-37-ladakh-geojson.zip
+84a26a702c765c07efd3866cfa46c43d7e59910901de91e9cf5f32576402b7c5  boundaries-37-ladakh-parquet.zip
 ```
 
 Save the three lines as `checksums.txt` and run `shasum -a 256 -c checksums.txt`.

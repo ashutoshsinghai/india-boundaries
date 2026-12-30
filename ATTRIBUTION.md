@@ -9,7 +9,7 @@ This project only splits other people's work by state. The credit belongs to the
 | **[Local Government Directory (LGD)](https://lgdirectory.gov.in/)**, Ministry of Panchayati Raj, Government of India | The official codes and names of states, districts, sub-districts, blocks, gram panchayats and villages |
 | **[NIC Bharatmaps](https://bharatmaps.gov.in/)**, National Informatics Centre | The boundaries drawn for the LGD units |
 | **[Swachh Bharat Mission (Urban)](https://sbmurban.org/)**, Ministry of Housing and Urban Affairs | The town (ULB) and urban ward boundaries |
-| **[bharatlas](https://bharatlas.com)** | Gathers these layers, cleans them, and publishes each one for all of India as Shapefile, Parquet and GeoJSON. Every file here is cut from a bharatlas file |
+| **[bharatlas](https://bharatlas.com)** | Gathers these layers, cleans them, and publishes each one for all of India as Shapefile, Parquet and GeoJSON. Every file here is cut from a bharatlas file (the GeoJSON of villages and gram panchayats is made here from bharatlas's Parquet) |
 
 ## How to credit
 

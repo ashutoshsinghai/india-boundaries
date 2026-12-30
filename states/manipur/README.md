@@ -18,8 +18,8 @@ LGD state code **14** · files made 2026-12-30 from [bharatlas](https://bharatla
 | [Districts](https://bharatlas.com/view/lgd_districts) | 16 | `LGD_Districts.shp` | `LGD_Districts.parquet` | `LGD_Districts.geojson` | CC-BY-4.0 |
 | [Sub-districts](https://bharatlas.com/view/lgd_subdistricts) | 39 | `LGD_Subdistricts.shp` | `LGD_Subdistricts.parquet` | `LGD_Subdistricts.geojson` | CC0-1.0 |
 | [Blocks](https://bharatlas.com/view/lgd_blocks) | 39 | `LGD_Blocks.shp` | `LGD_Blocks.parquet` | `LGD_Blocks.geojson` | CC0-1.0 |
-| [Gram panchayats](https://bharatlas.com/view/lgd_panchayats) | 0 | no rows | no rows | not published by bharatlas | CC0-1.0 |
-| [Villages](https://bharatlas.com/view/lgd_villages) | 0 | no rows | no rows | not published by bharatlas | CC0-1.0 |
+| [Gram panchayats](https://bharatlas.com/view/lgd_panchayats) | 0 | no rows | no rows | no rows | CC0-1.0 |
+| [Villages](https://bharatlas.com/view/lgd_villages) | 0 | no rows | no rows | no rows | CC0-1.0 |
 | [Towns and cities (ULBs)](https://bharatlas.com/view/sbm_ulbs) | 0 | no rows | no rows | no rows | CC0-1.0 |
 | [Urban wards](https://bharatlas.com/view/sbm_wards) | 0 | no rows | no rows | no rows | CC0-1.0 |
 
@@ -28,9 +28,9 @@ LGD state code **14** · files made 2026-12-30 from [bharatlas](https://bharatla
 ## Check a download
 
 ```
-3501abb5493233f3f65b9a06cecad4faccfa8340609cc9025afd9ce51b3914a2  boundaries-14-manipur-shp.zip
-a33fedbe5cd627fd429f42a702aa2974409c86cc3aa35af96d6db73fc12e9090  boundaries-14-manipur-geojson.zip
-26772a045fef2e1fe49af12f36850aebe3d354767a41d79e1dee71c250325bb4  boundaries-14-manipur-parquet.zip
+b9a786cffb281f04fecfacb95f22a97bbce2e24503f8c3152171104a5f09a3cb  boundaries-14-manipur-shp.zip
+82d82f9e4be887f5e9fdebd33bef1bc5ef3ff1c80b323048210ed83024c610df  boundaries-14-manipur-geojson.zip
+775172ee7c836fb36f05b7ae082e22b520c4cee47bf93e249a01f7cadea9ec89  boundaries-14-manipur-parquet.zip
 ```
 
 Save the three lines as `checksums.txt` and run `shasum -a 256 -c checksums.txt`.

@@ -7,7 +7,7 @@ LGD state code **16** · files made 2026-12-30 from [bharatlas](https://bharatla
 | Format | File | Size | Layers inside |
 |---|---|---:|---|
 | **Shapefile** | [`boundaries-16-tripura-shp.zip`](https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-16-tripura-shp.zip) | 7.7 MB | 6: State outline, Districts, Sub-districts, Blocks, Gram panchayats, Villages |
-| **GeoJSON** | [`boundaries-16-tripura-geojson.zip`](https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-16-tripura-geojson.zip) | 2.0 MB | 4: State outline, Districts, Sub-districts, Blocks |
+| **GeoJSON** | [`boundaries-16-tripura-geojson.zip`](https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-16-tripura-geojson.zip) | 5.3 MB | 6: State outline, Districts, Sub-districts, Blocks, Gram panchayats, Villages |
 | **Parquet** | [`boundaries-16-tripura-parquet.zip`](https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-16-tripura-parquet.zip) | 6.7 MB | 6: State outline, Districts, Sub-districts, Blocks, Gram panchayats, Villages |
 
 ## What is inside
@@ -18,19 +18,21 @@ LGD state code **16** · files made 2026-12-30 from [bharatlas](https://bharatla
 | [Districts](https://bharatlas.com/view/lgd_districts) | 8 | `LGD_Districts.shp` | `LGD_Districts.parquet` | `LGD_Districts.geojson` | CC-BY-4.0 |
 | [Sub-districts](https://bharatlas.com/view/lgd_subdistricts) | 23 | `LGD_Subdistricts.shp` | `LGD_Subdistricts.parquet` | `LGD_Subdistricts.geojson` | CC0-1.0 |
 | [Blocks](https://bharatlas.com/view/lgd_blocks) | 58 | `LGD_Blocks.shp` | `LGD_Blocks.parquet` | `LGD_Blocks.geojson` | CC0-1.0 |
-| [Gram panchayats](https://bharatlas.com/view/lgd_panchayats) | 703 | `LGD_panchayats.shp` | `LGD_panchayats.parquet` | not published by bharatlas | CC0-1.0 |
-| [Villages](https://bharatlas.com/view/lgd_villages) | 880 | `LGD_Villages.shp` | `LGD_Villages.parquet` | not published by bharatlas | CC0-1.0 |
+| [Gram panchayats](https://bharatlas.com/view/lgd_panchayats) | 703 | `LGD_panchayats.shp` | `LGD_panchayats.parquet` | `LGD_panchayats.geojson` ¹ | CC0-1.0 |
+| [Villages](https://bharatlas.com/view/lgd_villages) | 880 | `LGD_Villages.shp` | `LGD_Villages.parquet` | `LGD_Villages.geojson` ¹ | CC0-1.0 |
 | [Towns and cities (ULBs)](https://bharatlas.com/view/sbm_ulbs) | 0 | no rows | no rows | no rows | CC0-1.0 |
 | [Urban wards](https://bharatlas.com/view/sbm_wards) | 0 | no rows | no rows | no rows | CC0-1.0 |
+
+¹ bharatlas publishes no GeoJSON for this layer. This file was made by this project from bharatlas's Parquet, with every column and every point kept, and is checked against it. Everything else is cut from bharatlas's own file of that format.
 
 **No rows for this state in bharatlas's files:** Towns and cities (ULBs), Urban wards. The layer is left out of the downloads.
 
 ## Check a download
 
 ```
-497d11c24c179935107ccd9555dc9bde46a41cb698c3731f2a604ac1035ccea7  boundaries-16-tripura-shp.zip
-f5f72b86bbb3b1edcf1fc0f1d82faefa511002d0442cd20749a8cf4d9c6b77f5  boundaries-16-tripura-geojson.zip
-d1197072036fab23ad02492df452f321022c5104f617fa12f79c41f6e5dc89da  boundaries-16-tripura-parquet.zip
+0d442cdd44cf135639364464bb6feca25b4d8d2cb8d7dbe7f6fc533662d180a3  boundaries-16-tripura-shp.zip
+b53eb2bae9e77744f648c6c03bd1408e4ecf398f734ba0d9f945329abfcf6281  boundaries-16-tripura-geojson.zip
+1759708282bc7478a0299b12181e31d3e4a4fea516da35c2a51612abdc946901  boundaries-16-tripura-parquet.zip
 ```
 
 Save the three lines as `checksums.txt` and run `shasum -a 256 -c checksums.txt`.

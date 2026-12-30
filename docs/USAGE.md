@@ -6,7 +6,7 @@ Unzip a download first. Each ZIP holds one file per layer (a Shapefile is five s
 |---|---|---|
 | Parquet | `LGD_Villages.parquet`, `SBM_Wards.parquet`, … | Analysis: DuckDB, pandas, R. Smallest and fastest |
 | Shapefile | `LGD_Villages.shp` (+ `.dbf`, `.shx`, `.prj`, `.cpg`) | QGIS, ArcGIS |
-| GeoJSON | `LGD_Districts.geojson`, … | Web maps, quick looks. No villages or gram panchayats |
+| GeoJSON | `LGD_Districts.geojson`, … | Web maps, quick looks. Villages and gram panchayats are large in this format |
 
 Coordinates are longitude and latitude on WGS 84.
 

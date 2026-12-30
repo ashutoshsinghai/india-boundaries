@@ -39,8 +39,12 @@ def state_page(code, m, man):
         out.append(f"| **{FORMAT_TITLE[f]}** | [`{m['files'][f]['name']}`]({DL}{m['files'][f]['name']}) | {mb(m['files'][f]['bytes'])} | {len(inside)}: {', '.join(inside)} |")
     out += ["", "## What is inside", "", "| Layer | Rows | Shapefile | Parquet | GeoJSON | Licence |", "|---|---:|---|---|---|---|"]
     for l in L:
-        n = n_rows(rows[l]); cell = lambda f: (f"`{L[l]['file']}.{EXT[f]}`" if rows[l].get(f) else ("not published by bharatlas" if f not in L[l]["formats"] else "no rows"))
+        n = n_rows(rows[l]); made = L[l].get("made_here", {})
+        cell = lambda f: (f"`{L[l]['file']}.{EXT[f]}`" + (" ¹" if f in made else "") if rows[l].get(f) else ("not published by bharatlas" if f not in L[l]["formats"] else "no rows"))
         out.append(f"| [{LAYER_TITLE[l]}]({L[l]['page']}) | {n:,} | {cell('shp')} | {cell('parquet')} | {cell('geojson')} | {L[l]['licence']} |")
+    if any(L[l].get("made_here") and n_rows(rows[l]) for l in L):
+        out += ["", "¹ bharatlas publishes no GeoJSON for this layer. This file was made by this project from bharatlas's Parquet, with every column and every point kept, "
+                "and is checked against it. Everything else is cut from bharatlas's own file of that format."]
     empty = [LAYER_TITLE[l] for l in L if not n_rows(rows[l])]
     if empty: out += ["", f"**No rows for this state in bharatlas's files:** {', '.join(empty)}. The layer is left out of the downloads."]
     out += ["", "## Check a download", "", "```", *[f"{m['files'][f]['sha256']}  {m['files'][f]['name']}" for f in man["formats"]], "```", "",
@@ -93,10 +97,10 @@ def layers_page(man, originals):
     for l, L in man["layers"].items():
         src = L["source_files"]; total = L["rows_in_source"]
         out += [f"## {LAYER_TITLE[l]}", "", f"- **Files:** `{L['file']}` · **Formats:** {', '.join(FORMAT_TITLE[f] for f in man['formats'] if f in L['formats'])}"
-                + ("" if "geojson" in L["formats"] else " (bharatlas publishes no GeoJSON for this layer, so none is made)"),
+                + (" (the GeoJSON is made by this project from bharatlas's Parquet; bharatlas publishes none for this layer)" if "geojson" in L.get("made_here", {}) else ""),
                 f"- **Rows in all of India:** {total.get('parquet', total.get('shp')):,} · **Rows that carry no state code:** {L['rows_without_a_state'].get('parquet', 0):,}",
                 f"- **State is told by the column:** `{L['state_code_field']}`", f"- **Licence:** {L['licence']} · **From:** {L['upstream']} · [bharatlas page]({L['page']})",
-                f"- **Cut from:** " + ", ".join(f"`{src[f]}`" for f in man["formats"] if f in src), ""]
+                f"- **Cut from:** " + ", ".join(f"`{src[f]}`" + (" (converted to GeoJSON)" if f in L.get("made_here", {}) else "") for f in man["formats"] if f in src), ""]
         if originals and "parquet" in src and (Path(originals) / src["parquet"]).exists():
             s = pq.read_schema(Path(originals) / src["parquet"])
             out += ["| Column | Type |", "|---|---|", *[f"| `{n}` | {t} |" for n, t in zip(s.names, s.types)], ""]

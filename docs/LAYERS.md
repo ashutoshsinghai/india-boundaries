@@ -139,11 +139,11 @@ The column lists below are read from the Parquet files. Shapefile column names a
 
 ## Gram panchayats
 
-- **Files:** `LGD_panchayats` · **Formats:** Shapefile, Parquet (bharatlas publishes no GeoJSON for this layer, so none is made)
+- **Files:** `LGD_panchayats` · **Formats:** Shapefile, GeoJSON, Parquet (the GeoJSON is made by this project from bharatlas's Parquet; bharatlas publishes none for this layer)
 - **Rows in all of India:** 319,287 · **Rows that carry no state code:** 0
 - **State is told by the column:** `st_lgd`
 - **Licence:** CC0-1.0 · **From:** Local Government Directory (LGD), boundaries from NIC Bharatmaps · [bharatlas page](https://bharatlas.com/view/lgd_panchayats)
-- **Cut from:** `LGD_panchayats.shp`, `LGD_panchayats.4d19ab39.parquet`
+- **Cut from:** `LGD_panchayats.shp`, `LGD_panchayats.4d19ab39.parquet` (converted to GeoJSON), `LGD_panchayats.4d19ab39.parquet`
 
 | Column | Type |
 |---|---|
@@ -192,11 +192,11 @@ The column lists below are read from the Parquet files. Shapefile column names a
 
 ## Villages
 
-- **Files:** `LGD_Villages` · **Formats:** Shapefile, Parquet (bharatlas publishes no GeoJSON for this layer, so none is made)
+- **Files:** `LGD_Villages` · **Formats:** Shapefile, GeoJSON, Parquet (the GeoJSON is made by this project from bharatlas's Parquet; bharatlas publishes none for this layer)
 - **Rows in all of India:** 584,615 · **Rows that carry no state code:** 0
 - **State is told by the column:** `state_lgd`
 - **Licence:** CC0-1.0 · **From:** Local Government Directory (LGD), boundaries from NIC Bharatmaps · [bharatlas page](https://bharatlas.com/view/lgd_villages)
-- **Cut from:** `LGD_Villages.shp`, `LGD_Villages.487fa00b.parquet`
+- **Cut from:** `LGD_Villages.shp`, `LGD_Villages.487fa00b.parquet` (converted to GeoJSON), `LGD_Villages.487fa00b.parquet`
 
 | Column | Type |
 |---|---|

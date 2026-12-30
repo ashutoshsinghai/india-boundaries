@@ -7,7 +7,8 @@ Each format is cut from bharatlas's own file of that format. Nothing is converte
   Shapefile  <- bharatlas's shapefile   (the state's records copied out of the .shp and .dbf as they are, byte for byte)
   Parquet    <- bharatlas's Parquet     (rows of the state, same schema, same compression)
   GeoJSON    <- bharatlas's GeoJSON     (the state's feature lines copied as they are, byte for byte)
-A layer that bharatlas does not publish in a format is not made in that format.
+One exception, marked wherever it shows: bharatlas publishes no GeoJSON for gram panchayats and villages, so for those two layers the GeoJSON is
+made here from bharatlas's Parquet (every column, every point at full precision) and is checked against it.
 
 Output, per state:  boundaries-<LGD code>-<state>-{shp,geojson,parquet}.zip   and manifest.json (rows, sizes, SHA-256, sources, licences).
 States and their codes are read from the States layer; rows are selected by the state code each layer carries.
@@ -20,6 +21,8 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 import pyogrio
+import shapely
+import shapely.geometry
 
 warnings.filterwarnings("ignore")
 # layer -> (file stem, field holding the state's LGD code, licence, page, upstream publisher)
@@ -138,10 +141,11 @@ def attribution(state, note):
     """The plain-text credit that travels inside every ZIP."""
     lines = [f"Boundaries of {state}", "=" * (14 + len(state)), "",
              "These files are cut, state by state, from the all-India boundary layers published by bharatlas (https://bharatlas.com).",
-             "What was changed: only the rows of this state were taken out of each all-India file. No shape, column or value was changed,",
-             "and no format was converted into another.", "", "Layers in this download, their makers and licences:", ""]
+             "What was changed: only the rows of this state were taken out of each all-India file. No shape, column or value was changed.",
+             "Each format is cut from bharatlas's own file of that format, except where a layer below carries a NOTE.", "", "Layers in this download, their makers and licences:", ""]
     for layer, L in note["layers"].items():
-        if note["rows"].get(layer): lines += [f"  {L['file']}  ({note['rows'][layer]:,} rows)", f"    made by : {L['upstream']}", f"    licence : {L['licence']}", f"    original: {L['page']}", ""]
+        if note["rows"].get(layer): lines += [f"  {L['file']}  ({note['rows'][layer]:,} rows)", f"    made by : {L['upstream']}", f"    licence : {L['licence']}", f"    original: {L['page']}",
+                                              *([f"    NOTE    : this GeoJSON file was {L['note']}."] if L.get("note") else []), ""]
     lines += ["Licences: CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/ , CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/",
               "A layer under CC-BY-4.0 asks you to credit its maker when you use or share it. For CC0 layers credit is appreciated.", "",
               "Suggested credit:", "  Boundaries: Local Government Directory (LGD) and NIC Bharatmaps; Swachh Bharat Mission (Urban), MoHUA.",
@@ -149,6 +153,26 @@ def attribution(state, note):
               "Boundaries are for reference, not legal authority. This project is not affiliated with bharatlas or any Government of India body.",
               f"Files made {note['made']}. More: https://github.com/ashutoshsinghai/india-boundaries", ""]
     return "\n".join(lines)
+
+
+def geojson_from_parquet(src, field, states, work, stem):
+    """For a layer bharatlas does not publish as GeoJSON: write the state's Parquet rows as GeoJSON, in the same one-feature-per-line layout.
+    Every column becomes a property; every point is written with all its digits, so reading the file back gives the same numbers."""
+    t = pq.read_table(src); codes = [code_of(v) for v in t.column(field).to_pylist()]; geom_col = json.loads(t.schema.metadata[b"geo"])["primary_column"]
+    props = [n for n in t.column_names if n != geom_col]; cols = {n: t.column(n).to_pylist() for n in props}; wkb = t.column(geom_col).to_pylist()
+    files, rows = {}, {c: 0 for c in states}
+    for i, code in enumerate(codes):
+        if code not in rows: continue
+        if code not in files:
+            files[code] = open(work / f"{code:02d}" / "geojson" / f"{stem}.geojson", "w", encoding="utf-8")
+            files[code].write('{\n"type": "FeatureCollection",\n"name": ' + json.dumps(stem) + ',\n"features": [\n')
+        g = shapely.from_wkb(wkb[i]) if wkb[i] is not None else None
+        feat = {"type": "Feature", "properties": {n: (None if isinstance(v, float) and v != v else v) for n in props for v in (cols[n][i],)},
+                "geometry": shapely.geometry.mapping(g) if g is not None and not g.is_empty else None}
+        files[code].write((",\n" if rows[code] else "") + json.dumps(feat, ensure_ascii=False, allow_nan=False, default=str)); rows[code] += 1
+    for f in files.values(): f.write("\n]\n}\n"); f.close()
+    known = set(states)
+    return rows, len(codes), sum(1 for c in codes if c not in known)
 
 
 def main():
@@ -164,7 +188,7 @@ def main():
     for c in states:
         for f in FORMATS: (work / f"{c:02d}" / f).mkdir(parents=True)
     man = {"made": date.today().isoformat(), "source": "https://bharatlas.com", "formats": list(FORMATS),
-           "layers": {k: {"file": v[0], "state_code_field": v[1], "licence": v[2], "page": v[3], "upstream": v[4], "formats": [], "source_files": {}, "rows_in_source": {}, "rows_without_a_state": {}} for k, v in LAYERS.items()},
+           "layers": {k: {"file": v[0], "state_code_field": v[1], "licence": v[2], "page": v[3], "upstream": v[4], "formats": [], "source_files": {}, "rows_in_source": {}, "rows_without_a_state": {}, "made_here": {}} for k, v in LAYERS.items()},
            "states": {f"{c:02d}": {"name": n, "slug": slug(n), "rows": {}, "files": {}} for c, n in names.items()}, "row_counts_that_differ_between_formats": []}
     for layer, (stem, field, *_r) in LAYERS.items():
         L = man["layers"][layer]; got = {}
@@ -172,6 +196,10 @@ def main():
             if src is None: continue
             rows, total, loose = fn(src, field, states, work, stem)
             L["formats"].append(fmt); L["source_files"][fmt] = src.name; L["rows_in_source"][fmt] = total; L["rows_without_a_state"][fmt] = loose; got[fmt] = rows
+        if "geojson" not in got and original(orig, stem, "parquet") is not None:      # bharatlas publishes no GeoJSON for this layer: made here from its Parquet
+            src = original(orig, stem, "parquet"); rows, total, loose = geojson_from_parquet(src, field, states, work, stem)
+            L["formats"].append("geojson"); L["source_files"]["geojson"] = src.name; L["rows_in_source"]["geojson"] = total; L["rows_without_a_state"]["geojson"] = loose; got["geojson"] = rows
+            L["made_here"]["geojson"] = f"made by this project from bharatlas's Parquet ({src.name}); bharatlas publishes no GeoJSON for this layer"
         for c in states:
             per = {f: got[f][c] for f in got}; man["states"][f"{c:02d}"]["rows"][layer] = per
             if len(set(per.values())) > 1: man["row_counts_that_differ_between_formats"].append({"state": names[c], "layer": layer, "rows": per})
@@ -181,7 +209,7 @@ def main():
         for f in FORMATS:
             target = out / f"boundaries-{c:02d}-{slug(n)}-{f}.zip"; files = sorted((work / f"{c:02d}" / f).iterdir())
             note = {"state": n, "lgd_code": c, "format": f, "made": man["made"], "source": man["source"], "rows": {l: r[f] for l, r in m["rows"].items() if f in r},
-                    "layers": {l: {k: v for k, v in man["layers"][l].items() if k in ("file", "licence", "page", "upstream")} for l in LAYERS if f in man["layers"][l]["formats"]}}
+                    "layers": {l: {k: v for k, v in man["layers"][l].items() if k in ("file", "licence", "page", "upstream")} | ({"note": man["layers"][l]["made_here"][f]} if f in man["layers"][l]["made_here"] else {}) for l in LAYERS if f in man["layers"][l]["formats"]}}
             with zipfile.ZipFile(target, "w", zipfile.ZIP_STORED if f == "parquet" else zipfile.ZIP_DEFLATED) as z:
                 for p in files: z.write(p, p.name)
                 z.writestr("manifest.json", json.dumps(note, indent=1))

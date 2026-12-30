@@ -18,8 +18,8 @@ LGD state code **1** · files made 2026-12-30 from [bharatlas](https://bharatlas
 | [Districts](https://bharatlas.com/view/lgd_districts) | 22 | `LGD_Districts.shp` | `LGD_Districts.parquet` | `LGD_Districts.geojson` | CC-BY-4.0 |
 | [Sub-districts](https://bharatlas.com/view/lgd_subdistricts) | 78 | `LGD_Subdistricts.shp` | `LGD_Subdistricts.parquet` | `LGD_Subdistricts.geojson` | CC0-1.0 |
 | [Blocks](https://bharatlas.com/view/lgd_blocks) | 257 | `LGD_Blocks.shp` | `LGD_Blocks.parquet` | `LGD_Blocks.geojson` | CC0-1.0 |
-| [Gram panchayats](https://bharatlas.com/view/lgd_panchayats) | 0 | no rows | no rows | not published by bharatlas | CC0-1.0 |
-| [Villages](https://bharatlas.com/view/lgd_villages) | 0 | no rows | no rows | not published by bharatlas | CC0-1.0 |
+| [Gram panchayats](https://bharatlas.com/view/lgd_panchayats) | 0 | no rows | no rows | no rows | CC0-1.0 |
+| [Villages](https://bharatlas.com/view/lgd_villages) | 0 | no rows | no rows | no rows | CC0-1.0 |
 | [Towns and cities (ULBs)](https://bharatlas.com/view/sbm_ulbs) | 73 | `SBM_ULBs.shp` | `SBM_ULBs.parquet` | `SBM_ULBs.geojson` | CC0-1.0 |
 | [Urban wards](https://bharatlas.com/view/sbm_wards) | 869 | `SBM_Wards.shp` | `SBM_Wards.parquet` | `SBM_Wards.geojson` | CC0-1.0 |
 
@@ -28,9 +28,9 @@ LGD state code **1** · files made 2026-12-30 from [bharatlas](https://bharatlas
 ## Check a download
 
 ```
-2797efb4be54d1c890f83ba4c643c437d300be6ae801f2159b04424ac2e64e53  boundaries-01-jammu-and-kashmir-shp.zip
-1757776a2c822cd15493e168199ef59395d097bb6476a1eedcc7f1dc3f60e68f  boundaries-01-jammu-and-kashmir-geojson.zip
-442e5394fae09ceb3648e4bb431cb3b94b8eefed4c32e2a77d8542c16094f86a  boundaries-01-jammu-and-kashmir-parquet.zip
+f51cad829c19f6079f4b053e6e7910cd264f768b2d2a2f78562dabe086f738e8  boundaries-01-jammu-and-kashmir-shp.zip
+966deeae7807c5dda56e0a69e07c660695b063d89fc6d422b5b401ce790bc4f4  boundaries-01-jammu-and-kashmir-geojson.zip
+034219fd95e5ca0d1d508b79f16ad3fd68aa9146f729725b80faaed745bb2a65  boundaries-01-jammu-and-kashmir-parquet.zip
 ```
 
 Save the three lines as `checksums.txt` and run `shasum -a 256 -c checksums.txt`.

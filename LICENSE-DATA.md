@@ -1,7 +1,8 @@
 # Data licence
 
 The files in this project's **GitHub Releases** are bharatlas's all-India boundary layers, cut into one set per state. Nothing else is done to them:
-no shape is edited, no column is renamed, and no format is converted into another.
+no shape is edited and no column is renamed. Each format is cut from bharatlas's own file of that format, with one marked exception:
+bharatlas publishes no GeoJSON for gram panchayats and villages, so those two GeoJSON files are made here from bharatlas's Parquet.
 
 Only code and documentation live in this git repository; they are under the [MIT licence](LICENSE). The data keeps the licence of the layer it comes from.
 
