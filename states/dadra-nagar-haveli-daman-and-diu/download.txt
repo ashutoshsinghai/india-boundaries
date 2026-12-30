@@ -1,0 +1,3 @@
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-38-dadra-nagar-haveli-daman-and-diu-geojson.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-38-dadra-nagar-haveli-daman-and-diu-parquet.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-38-dadra-nagar-haveli-daman-and-diu-shp.zip

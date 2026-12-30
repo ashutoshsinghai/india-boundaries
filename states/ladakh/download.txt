@@ -1,0 +1,3 @@
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-37-ladakh-geojson.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-37-ladakh-parquet.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-37-ladakh-shp.zip

@@ -1,0 +1,3 @@
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-11-sikkim-geojson.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-11-sikkim-parquet.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-11-sikkim-shp.zip

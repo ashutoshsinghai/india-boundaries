@@ -1,0 +1,3 @@
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-16-tripura-geojson.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-16-tripura-parquet.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-16-tripura-shp.zip

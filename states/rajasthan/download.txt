@@ -1,0 +1,3 @@
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-08-rajasthan-geojson.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-08-rajasthan-parquet.zip
+https://github.com/ashutoshsinghai/india-boundaries/releases/latest/download/boundaries-08-rajasthan-shp.zip
