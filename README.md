@@ -27,16 +27,19 @@ This project cuts those files by state, so you download only your state, in the 
 
 ## What is inside a state
 
-| Layer | What it is | Shapefile | Parquet | GeoJSON |
-|---|---|:---:|:---:|:---:|
-| State outline | The state itself | ✅ | ✅ | ✅ |
-| Districts | | ✅ | ✅ | ✅ |
-| Sub-districts | Tehsils, taluks, mandals | ✅ | ✅ | ✅ |
-| Blocks | Development blocks | ✅ | ✅ | ✅ |
-| Gram panchayats | | ✅ | ✅ | — |
-| Villages | | ✅ | ✅ | — |
-| Towns and cities | Urban local bodies (ULBs) | ✅ | ✅ | ✅ |
-| Urban wards | | ✅ | ✅ | ✅ |
+| Layer | What it is | Boundaries as of | Shapefile | Parquet | GeoJSON |
+|---|---|:---:|:---:|:---:|:---:|
+| State outline | The state itself | 2024 | ✅ | ✅ | ✅ |
+| Districts | | 2026 | ✅ | ✅ | ✅ |
+| Sub-districts | Tehsils, taluks, mandals | 2023 | ✅ | ✅ | ✅ |
+| Blocks | Development blocks | 2024 | ✅ | ✅ | ✅ |
+| Gram panchayats | | 2024 | ✅ | ✅ | — |
+| Villages | | 2024 | ✅ | ✅ | — |
+| Towns and cities | Urban local bodies (ULBs) | not stated | ✅ | ✅ | ✅ |
+| Urban wards | | not stated | ✅ | ✅ | ✅ |
+
+"Boundaries as of" is the year bharatlas gives each layer on its page. The layers are of different years, so they do not always line up with each other.
+bharatlas last changed these files between 15 November and 6 December 2026; this release was cut from them on 30 December 2026.
 
 **Why no GeoJSON for gram panchayats and villages?** bharatlas does not publish those two layers as GeoJSON, and this project does not convert formats. Use the Shapefile or Parquet for them.
 
